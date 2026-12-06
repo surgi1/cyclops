@@ -1,0 +1,43 @@
+latin on the front side:
+everything you can imagine is real
+
+
+the 26 sectors seem to be regular sectors and seem to meet at the center of the coin as expected, but the center of the spiral has a slight offset towards the M letter
+
+
+starting on sector V (start of the spiral) here is the transcription:
+
+VV CC UU SS PP WW JJ TT GG II OO BB LL DD RR MM EE FF QQ XX HH NN ZZ AA YY KK
+5D 71 E8 90 3B C4 15 7E F9 22 48 6D D0 95 5A 87 E1 2C 73 3E B7 89 4C 1A F2  6
+
+const xlate = s => {
+    let table = {
+        "V": "5D",
+        "C": "71",
+        "U": "E8",
+        "S": "90",
+        "P": "3B",
+        "W": "C4",
+        "J": "15",
+        "T": "7E",
+        "G": "F9",
+        "I": "22",
+        "O": "48",
+        "B": "6D",
+        "L": "D0",
+        "D": "95",
+        "R": "5A",
+        "M": "87",
+        "E": "E1",
+        "F": "2C",
+        "Q": "73",
+        "X": "3E",
+        "H": "B7",
+        "N": "89",
+        "Z": "4C",
+        "A": "1A",
+        "Y": "F2",
+        "K": "06"
+    }
+    return s.split('').map(l => table[l]).join(' ');
+}

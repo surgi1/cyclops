@@ -1,0 +1,128 @@
+07: done
+
+09/2025 hint from Trevor
+========================
+
+COYOTE 
+FOBSDI -> ROT 10 -> VERITY
+TPYYVY -> ROT 7 -> MIRROR
+SZFKSJCCV -> vigenere by MIRROR -> GROTESQUE 
+
+recover "COYOTE VERITY MIRROR GROTESQUE" is joy!
+
+
+===================
+
+
+audacity: nyquist prompt: (mult *track* (hzosc 3166))
+
+best hearing: nyquist prompt: (mult *track* (hzosc 3303))
+and cut anything above 5kHz - the spectrum seems mirrored exactly around 3303 Hz
+
+better results with this nyquist:
+(setf cf 3200) ; the carrier frequency
+(let ((demod (mult *track* (hzosc cf))))
+  (lowpass8 demod cf))
+
+coyote
+focfbi
+tcyyvy
+fvfafjccv
+
+coyote
+fobfbi
+tcyyvy
+fvfafjccv
+
+COYOTE
+FOBSDI (ROT 10 -> VERITY)
+CTYYVY
+FZFKFJCTV
+
+---------
+
+COYOTE
+FOBSPI      // ROT 10  VERIFY 
+TPYYVY      // ROT 7   MIRROR
+FZFKFJCTV   // ...
+
+---------
+
+mirrored
+
+4  vct JFK fzf  // JFK is sus, 1st 3 can be TBP (The Bay of Pigs, op connected to JFK), 1st could be MPM, Mary Pinchot Meyer?
+
+
+-----------
+
+re-read entry bells in A-G:
+
+BFB ADG BDD // here is an error in the track itself, last triplet should be BGD
+BGE BGD BBC
+DEB FCC CBF
+BGE DDA FCC
+BGD DDA BGD
+BGE
+
+`BFB ADG BGD BGE BGD BBC DEB FCC CBF BGE DDA FCC BGD DDA BGD BGE`.split(" ").map(v => clara[v]).join('')
+
+=> WHEREISMARYMEYER
+
+https://en.wikipedia.org/wiki/Mary_Pinchot_Meyer buried at MILFORD CEMETERY (off-game info)
+
+-----------
+From Inkie:
+
+I tried a little bit to clean the track07 ; nyquist is really hard to write in a readable manner ; I wanted to have a list of frequencies (bells ringing) to suppress the corresponding bands very narrowly. Here is my current nyquist script
+
+(setq carrier 3166)
+(setq freq (vector 3180 3407 3442 3469 3494 3557 3595 3634 3646 3690 3737 3810 3880 3960 4001 4081 4190 4291 4370 4498 4507 4655 4728 4882 4950 5119 5294 5320 5514 5715 5934 6095 6309))
+(setq Q (vector 40 19 30 30 40 30 20 30 30 30 30 15 30 30 30 30 30 30 30 30 30 30 30 30 30 30 30 30 30 30 30 30 30))
+(setq iter (length freq))
+
+(defun dehum (mysound itr)
+   (dotimes (i itr mysound)
+   (setf mysound (notch2 mysound (aref freq i) (aref Q i)))))
+
+(if (arrayp *track*)
+   (vector
+      (mult (dehum (aref *track* 0) iter) (hzosc carrier))
+      (mult (dehum (aref *track* 1) iter) (hzosc carrier)))
+(mult (dehum *track* setfreq iter) (hzosc carrier)))
+the 2 tables are calling notch2 frequency Q to suppress a frequency with narrowness Q ; the higher the Q the thinner the band
+probably my choice of frequencies or Q is not perfect as you can still hear some bells in the modified track
+
+but at least if you want to play with it is not too difficult.
+I also have the same script but without the mult at the end ; it is easier if you want to modify the frequencies because the mult modifies them
+(setq carrier 3166)
+(setq freq (vector 3180 3407 3442 3469 3494 3557 3595 3634 3646 3690 3737 3810 3880 3960 4001 4081 4190 4291 4370 4498 4507 4655 4728 4882 4950 5119 5294 5320 5514 5715 5934 6095 6309))
+(setq Q (vector 40 19 30 30 40 30 20 30 30 30 30 15 30 30 30 30 30 30 30 30 30 30 30 30 30 30 30 30 30 30 30 30 30))
+(setq iter (length freq))
+
+(defun dehum (mysound itr)
+   (dotimes (i itr mysound)
+   (setf mysound (notch2 mysound (aref freq i) (aref Q i)))))
+
+(if (arrayp *track*)
+   (vector
+      (dehum (aref *track* 0) iter)
+      (dehum (aref *track* 1) iter))
+(dehum *track* setfreq iter))
+
+
+-----------
+
+unfortunately, this is just nice, not a solution (3x3x3 cube)..
+
+
+                    C    O    Y
+                   O    T    E
+                  F    O    B
+
+                    S    D    I
+                   C    T    Y
+                  Y    V    Y
+
+                    F    Z    F
+                   K    F    J
+                  C    T    V

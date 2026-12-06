@@ -1,0 +1,10 @@
+test 3:
+C B ?(NOT ABCD) C D ?(VANILLA X, MINT X, CHOCO X, STRAWBERRY X) D ?(NOT ABCD) B
+
+test 5:
+1 D
+2 B
+3 C
+4 B
+5 C
+

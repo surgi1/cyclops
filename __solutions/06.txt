@@ -1,0 +1,43 @@
+06: done
+https://www.sigidwiki.com/wiki/Dual_Tone_Multi_Frequency_%28DTMF%29
+
+recording [hi, lo]
+210222111012210121120200211002112112221111002100220110021112212102210211211102212121211001121010120201
+112112202112002211212020112122200020122021220022122221222012001220112112002321112311001011111010110003
+
+numbers:
+657669828459327865867371658479823283698285773277697884798259326873657658328076659065325145565151561310
+
+ascii, https://www.dcode.fr/ascii-code to the rescue:
+
+ALERT; NAVIGATOR SERUM MENTOR; DIAL: PLAZA 3-8338
+
+found online the dial nr.: ABRAMSON.  Harold  Alexander,   133  E.  58th  St.,  11.30 to  1.     Tel.   Plaza  3-8338.
+found inside the PHONEBOOK: abramson harold alexandr MD OFF 133E58
+
+**
+JOSENONE@CYCLOPS:/> recover
+enter a recovery phrase: NAVIGATOR SERUM MENTOR
+RECOVERED 7 FILES:
+ - /CLASSIFIED/MESSAGES/BLENDOPS-SURFER
+ - /CLASSIFIED/BLENDING
+ - /MISC/SUBPROJECT-68
+ - /CLASSIFIED/OPS/KBURG
+ - /MESSAGES/KU/KU-2
+ - /MISC/CAMERON
+ - /CLASSIFIED/OPS/ANOMALIES
+**
+
+
+
+DIAL: PLAZA 3-8338 (from rec 06) ; DIALN 7529238338
+
+- requires whole PLAZA transcribed to numbers
+- the letters -> numbers transformation image is WRONG in the PHONEBOOK.pdf, Z is not 0 (but 9)
+
+leads to __solutions/Plaza38338_result.m4a DMTF (can be also read directly from the dev console network panel) 8379776669823283787982756976 which is dec/ascii SOMBER SNORKEL
+
+RECOVERED 3 FILES:
+ - /MESSAGES/KU/KU-3
+ - /RECOVERED/KLARA // nejaka forma defifrovaci tabulky A <-> CBF, B <-> GED, ...
+ - /CLASSIFIED/OPS/BRZ

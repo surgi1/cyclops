@@ -1,0 +1,81 @@
+09: done
+
+WEFAX IOC 288
+The starting tone is 2x frequency of whats on sigidwiki so you change the pitch by -50% in audacity
+Can use fldigi to decode by using file -> audio -> playback with the WAV after pitch change
+Set op mode to WEFAX IOC 288
+
+dots are arranged like this:
+4 5 3
+1 2 6
+
+https://revealedeye.substack.com/p/list-of-149-mkultra-subprojects
+
+Locations on the image numbered by the dot count (all used by MKULTRA):
+
+1: University of Rochester, School of Medicine and Dentistry
+    43.1226319790786, -77.62579547768568
+2: Potomac Annex where the CIA was born (OSS) Found via google image search and cryptome (Arlington County)
+    38.89519064454129, -77.0523251113498
+3: FMC Lexington - a famous narco prison, which may have been part of MKULTRA experiments by the CIA (also on google maps, but rotated 90 degrees in reality)
+    38.10438416454628, -84.56035170698686
+4: Cameron's office, Manhattan New York, https://www.historicaerials.com/viewer ;  ; aerials, 1966
+    40.76178879052835, -73.96810075877289
+5: Allan Memorial Institute https://en.wikipedia.org/wiki/Allan_Memorial_Institute ; SUBPROJECT-68.pdf
+    45.50621276736664, -73.58205949523489
+6: ?
+
+https://maps.app.goo.gl/6BFrGsjjwFGf1nND6 <- google map loc set
+
+If you imagine the loc of #6 being somewhere around Portland, the locations would be arranged into (deskewed) grid:
+5 6
+1 4
+3 2
+
+-----------
+
+note tuples at the end, if named 1 to 6 on their appearance:
+
+53 56 64 41
+35
+53 23
+56 62 23 35
+62 41
+32 53
+35
+53 14
+35 62 14
+53
+32 26 35
+16 65 32 12
+
+
+drawing letters on kind-of 7-seg!
+
+53 56 64 41
+=>
+ --
+|  |
+ --
+|
+
+-----------
+
+ --               --                                        -- 
+|  |  |    |     |  |    |  |    |   |    |  |  |    |  |    /
+|--   |    |     |  |  --|  |    |   |--  |--|  |    |  |   <
+|     |    |     |  |    |  |    |   |    |  |  |    |  |    \
+            --    --         --                       --    -- 
+
+
+> recover "pilot lithium"
+RECOVERED 0 FILES.
+
+
+
+------------
+
+extraction of the images with https://www.dxsoft.com/en/products/seatty/
+audacity -> slow down recording to 50%
+then in seatty, choose HF-FAX mode ; click start on the fax panel
+then File -> decode from file

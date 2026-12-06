@@ -1,0 +1,19 @@
+03: done
+
+LATER ALIGNS DOM N 9846 8320 9099 9858 8331 4096 10735 9223 10499 8839 8831
+
+ALERT SIGNAL MOD N 
+9846, 8320, 9099, 9858, 8331, 4096, 10735, 9223, 10499, 8839, 8831
+
+N = 127 (from recording 01)
+
+https://www.anagrammer.com/anagram-solver/
+https://www.scrabble-solver.com/
+https://www.dcode.fr/anagram-generator
+
+=> "CAROL COULD" (let's anagram it now) -> "CORAL CLOUD" YAY!
+
+FLOOR (DIV 127) => MAGMA THREE => GAMMA ETHER =>
+RECOVERED 1 FILE:
+ - /MESSAGES/SECURITY-BREACH
+

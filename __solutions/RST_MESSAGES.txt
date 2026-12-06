@@ -1,0 +1,99 @@
+
+All RST/MESSAGES are tackled here. Seemingly all of them are coded by vigenere TEMPLEDIVERS (from MARY.pdf)
+
+---------------------
+
+
+RST/MESSAGES/RST-MSG: (vigenere TEMPLEDIVERS)
+
+STRONGER ENCRYPTION SEEMS WISE. WE CURRENTLY VERIFYING THE POSSIBILITIES OF TRANSMITTING COMMUNICATIONS RESPONSIVE TO CRYPTONYM-ACTIVATED RETRIEVAL OPERATIONS. WE WILL USE THIS METHOD AS A MEANS OF LEAVING A TRAIL ON THE MAINFRAME UNIT.
+
+THE PROGRAM BEGAN IN WEST GERMANY. IT SPREAD AFTER KOREA.
+
+---------------------
+
+RST/MESSAGES/CROSSROADS:
+
+We find ourselves nearing a crossroads, burdened by a weight we never anticipated. The experiments were supposed to be a beacon of progress. Today, we fear they are a ticking time bomb.
+
+The data we've gathered, the results we've observed - they are alarming. We've unlocked a power that, in the wrong hands, could be catastrophic. The potential for misuse is staggering, and the safeguards we've put in place seem woefully inadequate.
+
+We have always believed in the transformative power of science, in its ability to better our world. But now, we are faced with the stark reality that our creation could do just the opposite. Blending technologies and mass hallucinations, it is now clear, have the power to warp reality beyond all imagination, inducing chaos and destruction on a scale we've never seen before.
+
+The program leadership is dismissive of our concerns. Their enthusiasm is undimmed. They refuse to see the horrors that our little tinkering with the box of pandora may bring forth.
+
+We do not know what will happen. This is our attempt to leave a record for posterity. If indeed there is one.
+
+RST
+
+---------------------
+
+RST/MESSAGES/UNEASE:
+
+A sense of unease has settled over us, a shadow that grows darker with each passing day. The blending operations, once a beacon of seamless integration, are now a source of inexplicable anomalies. Events are transpiring without authorization, without the presence of our centaur teams. It is as if the system has developed a mind of its own, a mind we neither understand nor control.
+
+The directors hold their cards close to their chest. Information is trickling down in hushed whispers, in hurried meetings behind closed doors. We are left to piece together the puzzle, to make sense of the chaos. The directors are as terrified as we are. The latest intelligence has shaken them to their core.
+
+We are attempting to document these anomalies, to find patterns in the randomness.
+
+We are advocating for the termination of the program, for a halt to the madness. But the urgency of the situation cannot be understated. We cannot afford to wait for the slow grind of bureaucracy, for the indecisiveness of politicians. The stakes are too high, the risk too great.
+
+We are on a collision course with disaster, speeding towards a cliff with no brakes.
+
+RST
+
+---------------------
+
+RST/MESSAGES/SITUATION-DIRE:
+
+The situation is dire, the atmosphere heavy with apprehension. We suspect we've made an error, one that cannot be undone, one that could have far-reaching consequences.
+
+Hostile blending operations and anomalous events are now occurring with alarming frequency. We simply don’t know whether we are under attack by hostile foreign agencies, or whether we’ve unleashed something truly anomalous...
+
+We are scrambling to gather data and analyze patterns to discern the source of these anomalies. The blending operations, previously seamless and undetectable, have taken a dramatic turn. We've started noticing discrepancies, glitches in the system that we can't account for with traditional models.
+
+There are two primary theories that we're investigating.
+
+The first hypothesis is that these are the maneuvers of hostile foreign agencies. They may have found a way to compromise our systems, using techniques that we've not yet encountered. If this is the case, we are dealing with an unprecedented level of covert warfare.
+
+The second theory is far more unsettling. It implies that our systems have reached a level of complexity where they are creating emergent behaviors that we can't predict or control. In other words, we may be witnessing the birth of something truly bizarre.
+
+Regardless of the cause, it is clear that we are in uncharted territory.
+
+And it is equally clear that the directors are either unable or unwilling to reign the program in.
+
+It is time to take matters into our own hands.
+
+We have pinpointed a weakness in the program architecture, and placed data describing that weakness in an area where it's bound to be unearthed by security personnel. (What better place to conceal our findings?)
+
+Even though we anticipate the data might be intercepted, we maintain confidence in its security. After engaging in discussions with our colleagues from a UK-based associate agency, we've employed a method of encryption for our data that necessitates a supercomputer's capabilities for decryption. This strategy may appear unconventional, yet we are steadfast in our belief in its effectiveness. This is part of our failsafe strategy.
+
+RST
+
+---------------------
+
+RST/MESSAGES/RST-CRYPT:
+
+WE HAVE ACHIEVED A SIGNIFICANT BREAKTHROUGH. WE MANAGED TO RETRIEVE THE PASSWORD FILE FOR THE DIRECTOR'S MAINFRAME ACCOUNT AND BELIEVE VALUABLE INFORMATION ABOUT THE PROGRAM IS SECURED THERE. WE TRUST THAT YOU ARE ABLE TO ACCESS THE FILE THROUGH THE AUTOMATED TRAIL OF BREADCRUMBS WE HAVE LEFT BEHIND.
+
+OUR VICTORY IN LOCATING THIS FILE HAS BEEN SHORT-LIVED. THE FILE IS ENCRYPTED. OUR ATTEMPTS TO DECRYPT IT HAVE BEEN IN VAIN AND WE HAVE BEEN UNABLE TO ACCESS THE ACCOUNT. WE BELIEVE IT USES TECHNOLOGY NOT YET AVAILABLE TO THE PUBLIC.
+
+THE STAKES ARE HIGHER THAN EVER.
+
+RST
+
+---------------------
+
+RST/MESSAGES/ENIGMA
+
+THE BLENDING ANOMALIES ARE NO LONGER ANOMALIES. THEY ARE INCREASING IN FREQUENCY AND INTENSITY. THE PROGRAM IS CONJURING HORRORS WE NEVER IMAGINED.
+
+THE MORE OUTLANDISH OF OUR THEORIES APPEARS TO BE CORRECT: BLENDING EXPERIMENTS HAVE GIVEN BIRTH TO BEHAVIORS BEYOND OUR UNDERSTANDING. THE DANGER THIS POSES IS IMMENSE.
+
+WE ARE STANDING ON THE PRECIPICE OF A DISASTER. THE SITUATION HAS ALREADY SPIRALED OUT OF CONTROL.
+
+THE DIRECTOR'S ENCRYPTION PACKAGE REMAINS AN ENIGMA, A PUZZLE WE HAVE YET TO SOLVE.
+
+RST
+
+---------------------

@@ -1,0 +1,66 @@
+classified/DOROTHY.MP4
+
+(reversed using https://ezgif.com/reverse-video)
+
+dialn 3857855 ; works wonders!
+
+--------------
+update:
+> connect aspin
+works too
+
+the actual root password is "magic" (no quotes, lowercase); was cracked by rewritten crypt.c, bruteforces
+
+--------------
+
+An experimental research project in an alternative route: dial the following number: DU 5-7855  (DU=38)
+^ emulace stare unixove masiny!! PDP11/70 s necim jako Unix v4 - user je KUA (KUALEMBIC?)
+- je treba se dostat k zadani CRYPTO ulohy (nize), ta je v /backup, jenze pristup je jen pro roota
+- rootovo zahashovane heslo je v etc/passwd
+- da se (pry) precist DSK, pripadne hacknout JS disk ops a zaridit, aby root nemel heslo
+- da se lognout jako bin, bez hesla, pak je pristup ke vsem zdrojakum
+- da se pak exploitnout bug v su commandu, napr. takovymto heslem:
+0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789-----Dv2jTBnD:
+100 digits (10x 0123456789)
+followed by five dashes
+followed by Dv2jTBnD
+followed by a colon ":"
+
+---------------------
+
+ASPIN / CRYPTO AWESOMENESS: done
+
+https://www.cryptool.org/en/cto/rsa-visual
+
+faktorizace bigintu: https://www.cryptool.org/en/cto/msieve
+je pouzita early varianta RSA, kde e=n
+
+p: 537260845877901407981776565352666846917
+q: 636800095981404381448117467009893390867
+psi: 342127758222098123128523277343133747785494470783591215896987608024019774669256
+n: 342127758222098123128523277343133747786668531725450521686417502056382334907039
+e (forced) 342127758222098123128523277343133747786668531725450521686417502056382334907039
+d: 327203312189859084705159325978684651567839306876599149901319692923340582543951
+
+then https://www.dcode.fr/rsa-cipher
+
+SAFFRON LANTERN
+RECOVERED 4 FILES:
+ - /RST/MISC/OLSON
+ - /RST/MESSAGES/RST-MSG
+ - /MESSAGES/KU/APOLOGIES
+ - /MESSAGES/BREACH-CONTAINED
+
+EASTERN HOWLER
+RECOVERED 3 FILES:
+ - /RST/MISC/OVERT_AND_COVERT
+ - /RST/MESSAGES/CROSSROADS
+ - /RST/BLEND-OPS/SCORP
+
+VENOM VISIONARY
+RECOVERED 4 FILES:
+ - /RST/MESSAGES/UNEASE
+ - /RST/BLEND-OPS/WEEKS
+ - /MESSAGES/KU/PROGRAM-IS-GOOD
+ - /RST/MISC/SUBPROJECT-47
+

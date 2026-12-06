@@ -1,0 +1,884 @@
+ SCORE  | EVALUATION |   LOGON    |    TEAM    |   STATUS   |  PROGRAM
+        |   POINTS   |            |            |            |  PROGRESS
+========+============+============+============+============+===========
+345,091 | 23,000     | JOSENONE   |            | CENTAUR    | 100%
+345,091 | 23,000     | MK42       | MKULTRA    | CENTAUR    | 100%
+345,084 | 23,000     | BSJOLEN    | AUTOMATON  | CENTAUR    | 100%
+322,018 | 23,000     | ACURISU    | ORGANIZERS | CENTAUR    | 93%
+322,017 | 23,000     | ORGANIZERS | ORGANIZERS | CENTAUR    | 93%
+322,006 | 23,000     | TEM        | SPACE      | CENTAUR    | 93%
+299,013 | 23,000     | HUDEL      | COOL_CDE   | CENTAUR    | 86%
+299,008 | 23,000     | C4R2A      | COOL_CDE   | CENTAUR    | 86%
+276,024 | 23,000     | KAI2       | ¯\_(ツ)_/¯ | CENTAUR    | 80%
+270,006 | 22,500     | JEBI       | PYJAM.AS   | CENTAUR    | 80%
+253,060 | 23,000     | CSA2D7     |            | PRINCIPAL  | 73%
+253,007 | 23,000     | ZESKI      |            | PRINCIPAL  | 73%
+230,007 | 23,000     | PASSWORTCH | COOL_CDE   | PRINCIPAL  | 66%
+230,006 | 23,000     | BUMBLEBEE  |            | PRINCIPAL  | 66%
+230,005 | 23,000     | RENEGADE   | 0RGANIZERS | PRINCIPAL  | 66%
+230,003 | 23,000     | ALISALICEL |            | PRINCIPAL  | 66%
+225,004 | 22,500     | CREDULOUS  |            | PRINCIPAL  | 66%
+184,004 | 23,000     | OXACAT     | TREATACTOR | PRINCIPAL  | 53%
+184,003 | 23,000     | NAPH       | TREATACTOR | PRINCIPAL  | 53%
+184,003 | 23,000     | MEPHISTO   | TABVILLAGE | PRINCIPAL  | 53%
+184,002 | 23,000     | DAVINOV    | DAVID2     | PRINCIPAL  | 53%
+184,002 | 23,000     | HERCULES   | TREATACTOR | PRINCIPAL  | 53%
+184,002 | 23,000     | OXADOS     | CY.SQRL    | PRINCIPAL  | 53%
+184,002 | 23,000     | SANDUUZ    | YOUNGTURKS | PRINCIPAL  | 53%
+184,002 | 23,000     | STRUCK     | TABVILLAGE | PRINCIPAL  | 53%
+183,700 | 16,700     | A2         | PYJAM.AS   | PRINCIPAL  | 73%
+180,004 | 22,500     | PHIPHI282  | TABVILLAGE | PRINCIPAL  | 53%
+177,606 | 22,200     | BARTH      | BARTH      | PRINCIPAL  | 53%
+176,014 | 22,000     | SAMBIOTECH |            | PRINCIPAL  | 53%
+161,087 | 23,000     | KAVEH      | THEGOAT    | PRINCIPAL  | 46%
+161,003 | 23,000     | KETER      | YOUNGTURKS | PRINCIPAL  | 46%
+161,001 | 23,000     | JAY        | COOL_CDE   | PRINCIPAL  | 46%
+160,318 | 22,900     | MOMO       | HAECKSEN   | PRINCIPAL  | 46%
+155,408 | 22,200     | KATALYST   | HAECKSEN   | PRINCIPAL  | 46%
+150,502 | 21,500     | ROLLO      | PSY        | PRINCIPAL  | 46%
+144,000 | 16,000     | IAN5V37C3  | SIGPWNY    | PRINCIPAL  | 60%
+138,002 | 23,000     | ZWOBIER    | PSY        | PRINCIPAL  | 40%
+136,205 | 22,700     | DSCHONI    | DSCHONI    | PRINCIPAL  | 40%
+136,201 | 22,700     | WARGRAVE   | PSY        | PRINCIPAL  | 40%
+135,005 | 22,500     | CUSIE      | ACH        | PRINCIPAL  | 40%
+133,503 | 22,250     | RKACHOWSKI | COOLTEAM   | PRINCIPAL  | 40%
+130,203 | 21,700     | FRED       | PSY        | PRINCIPAL  | 40%
+130,200 | 21,700     | HOLLOXX    |            | PRINCIPAL  | 40%
+122,503 | 17,500     | AZO        | YOUNGTURKS | PRINCIPAL  | 46%
+115,506 | 10,500     | METATARK   |            | PILOT -    | 73%
+115,004 | 23,000     | BLABLER    | B          | PRINCIPAL  | 33%
+113,503 | 22,700     | OROMIS     |            | PRINCIPAL  | 33%
+92,504  | 18,500     | ELSBURGCOR |            | PRINCIPAL  | 33%
+89,805  | 22,450     | PEGASUS    | THEGOAT    | PRINCIPAL  | 26%
+89,606  | 22,400     | DEZUGIN    |            | PRINCIPAL  | 26%
+89,203  | 22,300     | SOULSHAKE  | FNORD39    | PRINCIPAL  | 26%
+86,004  | 21,500     | DCCC       | RAKETE     | PRINCIPAL  | 26%
+82,005  | 20,500     | PENGUINEER | FNORD39    | PRINCIPAL  | 26%
+81,902  | 11,700     | CLAUS      | CLAUS      | PILOT -    | 46%
+76,506  | 8,500      | IAN5V      | QUIMIAN    | PILOT -    | 60%
+76,401  | 19,100     | PITU       |            | PRINCIPAL  | 26%
+74,005  | 18,500     | SBE        |            | PRINCIPAL  | 26%
+69,002  | 23,000     | PIXELSERGE |            | PRINCIPAL  | 20%
+69,000  | 23,000     | UNSINN     |            | PRINCIPAL  | 20%
+67,204  | 22,400     | TH0MAS     | ALLES!     | PRINCIPAL  | 20%
+66,602  | 22,200     | KIKA       | KIKA       | PRINCIPAL  | 20%
+64,519  | 21,500     | DZIGA      | COTDS      | PRINCIPAL  | 20%
+61,753  | 12,350     | ULA        | DREAM_TEAM | PILOT -    | 33%
+55,505  | 18,500     | RASCAT     | AGLINK     | PRINCIPAL  | 20%
+46,500  | 15,500     | OMAK       |            | PRINCIPAL  | 20%
+46,010  | 23,000     | JOE6902    | S4RGNAGEL  | PRINCIPAL  | 13%
+46,010  | 23,000     | TYOLUS     | S4RGNAGEL  | PRINCIPAL  | 13%
+46,008  | 23,000     | DD         | HC         | PRINCIPAL  | 13%
+46,008  | 23,000     | SP0RGS     | S4RGNAGEL  | PRINCIPAL  | 13%
+46,006  | 23,000     | RA2LOVER   | BURGGIT    | PRINCIPAL  | 13%
+46,004  | 23,000     | MID_KID    | HELP       | PRINCIPAL  | 13%
+46,004  | 23,000     | IS_NOT_VAL | WUBBEL     | PRINCIPAL  | 13%
+46,003  | 23,000     | CUKEN      | LTT        | PRINCIPAL  | 13%
+46,003  | 23,000     | JEGGE      |            | PRINCIPAL  | 13%
+45,805  | 22,900     | JOBE       | JOBE       | PRINCIPAL  | 13%
+45,800  | 22,900     | PUSSEGULL  | PUSSEGULL  | PRINCIPAL  | 13%
+45,608  | 5,700      | G0D33P3R   |            | PILOT -    | 53%
+44,503  | 22,250     | DIMP       | -          | PRINCIPAL  | 13%
+44,002  | 22,000     | BLIZZZY    | PSY        | PRINCIPAL  | 13%
+43,805  | 14,600     | EM1713     | AGLINK     | PRINCIPAL  | 20%
+43,004  | 21,500     | METAMUFFIN | WUBBEL     | PRINCIPAL  | 13%
+40,001  | 20,000     | MAUCH      | A HALBE    | PRINCIPAL  | 13%
+39,003  | 19,500     | PHILZEN    | QIBITS     | PRINCIPAL  | 13%
+36,001  | 18,000     | BLANK      | ELSBURG&CO | PRINCIPAL  | 13%
+32,505  | 16,250     | SIMON      | SIMON      | PRINCIPAL  | 13%
+27,004  | 13,500     | FLOENZENS  | NEED HELP  | PRINCIPAL  | 13%
+26,252  | 8,750      | SNOWWFOXX  | SWISS_FOX  | PILOT -    | 20%
+23,103  | 7,700      | DAIWAI     |            | PILOT -    | 20%
+23,005  | 23,000     | F3         |            | PRINCIPAL  | 6%
+23,005  | 23,000     | MMMM       |            | PRINCIPAL  | 0%
+23,005  | 23,000     | WHYWHY     | NONE       | PRINCIPAL  | 6%
+23,004  | 23,000     | CRD        |            | PRINCIPAL  | 6%
+23,004  | 23,000     | CRT        | HAXKO      | PRINCIPAL  | 6%
+23,004  | 23,000     | L4UCH      |            | PRINCIPAL  | 6%
+23,003  | 23,000     | PANIC      | ⸻ ‮   %215 | PRINCIPAL  | 6%
+23,003  | 23,000     | DOOF       |            | PRINCIPAL  | 0%
+23,003  | 23,000     | X2         | X5         | PRINCIPAL  | 6%
+23,003  | 23,000     | EDAR0      | EDAR0      | PRINCIPAL  | 6%
+23,002  | 23,000     | KAROT      |            | PRINCIPAL  | 6%
+23,002  | 23,000     | SU         | ROOT       | PRINCIPAL  | 0%
+23,002  | 23,000     | D          | N          | PRINCIPAL  | 0%
+23,002  | 23,000     | LUCIAN     | LUCKYL     | PRINCIPAL  | 0%
+23,001  | 23,000     | UMBRASSADO | ZIZANIA    | PRINCIPAL  | 0%
+23,001  | 23,000     | MOPPEL     | TREATACTOR | PRINCIPAL  | 6%
+23,001  | 23,000     | GEISTIGER  | FABOLOUS   | PRINCIPAL  | 6%
+22,526  | 22,500     | VAR        |            | PRINCIPAL  | 0%
+22,507  | 22,500     | YOYO       | YO         | PRINCIPAL  | 6%
+22,505  | 22,500     | HANTH      | ICUP       | PRINCIPAL  | 6%
+22,505  | 22,500     | IFUZZLE    | A HALBE    | PRINCIPAL  | 6%
+22,503  | 22,500     | BEHEMOTH   | BEHEMOTH   | PRINCIPAL  | 6%
+22,503  | 22,500     | X1         | X1         | PRINCIPAL  | 0%
+22,502  | 22,500     | MBR        | MBR        | PRINCIPAL  | 0%
+22,502  | 22,500     | XI         |            | PRINCIPAL  | 0%
+22,454  | 22,450     | SABRE      |            | PRINCIPAL  | 0%
+22,401  | 22,400     | GEOSEBBO   | RAKETE     | PRINCIPAL  | 0%
+22,302  | 22,300     | GG         | GG         | PRINCIPAL  | 0%
+22,252  | 22,250     | B          |            | PRINCIPAL  | 0%
+22,204  | 22,200     | WASD       | SBG        | PRINCIPAL  | 0%
+22,203  | 22,200     | KAPPAX     |            | PRINCIPAL  | 0%
+22,201  | 22,200     | AJIHUCBWQF | HACKNOLOGY | PRINCIPAL  | 6%
+22,104  | 22,100     | HANSBLIX   |            | PRINCIPAL  | 0%
+22,005  | 22,000     | LUX        | HS24       | PRINCIPAL  | 6%
+22,004  | 22,000     | XENGI      | HS24       | PRINCIPAL  | 0%
+22,003  | 22,000     | PGIRAFFE   | KIKA       | PRINCIPAL  | 6%
+21,800  | 21,800     | POLARIS    | QUTIE_AM   | PRINCIPAL  | 6%
+21,753  | 21,750     | RADOW      | PRPLSLTH   | PRINCIPAL  | 0%
+21,703  | 21,700     | POPLOL     | POP        | PRINCIPAL  | 6%
+21,603  | 21,600     | BOCIAN     | CYBERELFEN | PRINCIPAL  | 6%
+21,501  | 21,500     | CATAMIMA   | C2BANDE    | PRINCIPAL  | 0%
+21,002  | 21,000     | SY         |            | PRINCIPAL  | 0%
+21,002  | 10,500     | IGNISANULU |            | PILOT -    | 13%
+21,001  | 21,000     | HEIKO      | HAUSSCHUHE | PRINCIPAL  | 0%
+20,902  | 20,900     | BUH        | PINKNOISE  | PRINCIPAL  | 6%
+20,703  | 20,700     | GREPEXDEV  | RGV        | PRINCIPAL  | 6%
+20,504  | 20,500     | XEREXEXE   |            | PRINCIPAL  | 6%
+20,001  | 20,000     | BRUCELEE   | ONEEYEONLY | PRINCIPAL  | 0%
+19,502  | 19,500     | BAR        | FOOBAR     | PRINCIPAL  | 0%
+19,500  | 19,500     | RITE       | AMBER      | PRINCIPAL  | 0%
+19,254  | 19,250     | CUBEOS     |            | PRINCIPAL  | 6%
+19,006  | 19,000     | XPN3       | (T)ISSUES  | PRINCIPAL  | 6%
+19,004  | 9,500      | JAMASI     | CCCAC      | PILOT -    | 13%
+19,001  | 19,000     | SCULLY     | X-FILES    | PRINCIPAL  | 0%
+17,014  | 8,500      | MFJG       |            | PILOT -    | 13%
+16,702  | 16,700     | DOESNOTEXI | DINGDONG   | PRINCIPAL  | 0%
+15,902  | 5,300      | ZEHNSECHS  | ZEHNSECHS  | PILOT -    | 20%
+15,703  | 15,700     | DARQUISE   | SCHINKEN   | PRINCIPAL  | 6%
+15,702  | 15,700     | C0RE       | 37C3       | PRINCIPAL  | 6%
+15,502  | 15,500     | HASTERN    | WIKIPAKA   | PRINCIPAL  | 0%
+15,402  | 15,400     | RC         |            | PRINCIPAL  | 0%
+15,203  | 15,200     | ECORI      |            | PRINCIPAL  | 0%
+15,105  | 15,100     | BELPHEGAS  |            | PRINCIPAL  | 0%
+15,001  | 15,000     | ZUKO       |            | PRINCIPAL  | 0%
+14,701  | 14,700     | STRATOS    | GRAZIAS    | PRINCIPAL  | 0%
+14,603  | 7,300      | ADAM_MALYS |            | PILOT -    | 13%
+14,401  | 2,400      | MARS       | SHAPESHFTR | MID LEVEL  | 40%
+14,253  | 14,250     | HUHU23     | TACH       | PRINCIPAL  | 0%
+13,701  | 13,700     | SMED       | TEST       | PRINCIPAL  | 0%
+13,502  | 13,500     | TI471      | NOTEAMYET  | PRINCIPAL  | 6%
+13,001  | 13,000     | NO         |            | PRINCIPAL  | 6%
+12,954  | 12,950     | ROTILAM    |            | PRINCIPAL  | 0%
+12,902  | 12,900     | CYBERCLOPS |            | PRINCIPAL  | 0%
+12,801  | 6,400      | R2D2       |            | PILOT -    | 13%
+12,201  | 12,200     | PX         | GAEA       | PILOT      | 0%
+12,001  | 12,000     | QUEEENOFBE | MUNICH     | PILOT      | 0%
+12,000  | 12,000     | JKS        |            | PILOT -    | 6%
+11,951  | 11,950     | JDEV       |            | PILOT -    | 6%
+11,601  | 5,800      | SAM        |            | PILOT -    | 13%
+11,600  | 11,600     | ZELURKER   |            | PILOT -    | 6%
+11,504  | 11,500     | F4L        | DAWN       | PILOT      | 0%
+11,502  | 11,500     | MO         |            | PILOT -    | 6%
+11,500  | 11,500     | BRAVEHARTL |            | PILOT      | 0%
+11,253  | 11,250     | SV_GRAVITY | NOBODY     | PILOT -    | 6%
+11,101  | 11,100     | INSP       | INSP       | PILOT      | 0%
+11,053  | 11,050     | JL0W       | THE_NPES   | PILOT      | 0%
+10,951  | 10,950     | SIM        |            | PILOT      | 0%
+10,501  | 10,500     | FNORDY6    | ILLUMINIS  | PILOT      | 0%
+10,501  | 10,500     | NEEKO      | DAWN       | PILOT      | 0%
+10,301  | 10,300     | VIER       | S4RGNAGEL  | PILOT -    | 6%
+10,252  | 10,250     | SNFKN      | C2BANDE    | PILOT      | 0%
+10,002  | 10,000     | DANCER     |            | PILOT      | 0%
+9,752   | 9,750      | MIKADATA   |            | PILOT      | 0%
+9,602   | 9,600      | ACME       | ACME       | PILOT      | 0%
+9,551   | 9,550      | POSTPONER  |            | PILOT      | 0%
+9,254   | 9,250      | BORIS      | WHAATSUUP  | PILOT -    | 6%
+9,253   | 9,250      | COLIN      |            | PILOT      | 0%
+9,002   | 9,000      | NOWAY      | JUSTUS     | PILOT -    | 6%
+9,002   | 9,000      | BIERHUHN   | ROTELAMPE  | PILOT      | 0%
+9,000   | 9,000      | THX1138    |            | PILOT      | 0%
+8,801   | 8,800      | THEHE      | OLYMP      | PILOT      | 0%
+8,505   | 8,500      | DANGERRANG | (T)ISSUES  | PILOT -    | 6%
+8,505   | 8,500      | STEVE      | ILMENAU    | PILOT -    | 6%
+8,503   | 8,500      | CYCLOPSDM  | NONE       | PILOT -    | 6%
+8,503   | 8,500      | SIRATNYS   | CODE RED   | PILOT      | 0%
+8,503   | 8,500      | DTKE       | BUGFISH    | PILOT      | 0%
+8,503   | 8,500      | ANON1      | MINE       | PILOT      | 0%
+8,503   | 8,500      | COSMOGOS   |            | PILOT -    | 6%
+8,502   | 8,500      | NAOMI_A    | XXX        | PILOT      | 0%
+8,502   | 8,500      | MGALL      |            | PILOT      | 0%
+8,501   | 8,500      | MOEBIUS    |            | PILOT      | 0%
+8,500   | 8,500      | TAUSDD     | C2BANDE    | PILOT      | 0%
+8,500   | 8,500      | THEODOR    | ILMENAU    | PILOT -    | 6%
+8,500   | 8,500      | MARVIN     |            | PILOT      | 0%
+8,351   | 8,350      | FRANSENSON | SOLO_OPS   | PILOT      | 0%
+8,210   | 8,200      | JA_AK_RTGR | SEEDSTAR   | PILOT      | 0%
+8,203   | 8,200      | HIIMDAVE   | ELSBURG&CO | PILOT -    | 6%
+8,051   | 8,050      | EROM       | ROM        | PILOT      | 0%
+8,004   | 8,000      | KATJES     | HERINGE    | PILOT      | 0%
+8,002   | 8,000      | BLIPSI     |            | PILOT      | 0%
+8,001   | 8,000      | ARTI       |            | PILOT      | 0%
+8,001   | 8,000      | N2K        |            | PILOT      | 0%
+8,001   | 8,000      | P_G_M      | IDKLOL     | PILOT -    | 6%
+7,902   | 7,900      | MRJ0YK1LL  |            | PILOT      | 0%
+7,803   | 7,800      | ROBERTJ    | IRONY      | PILOT      | 0%
+7,801   | 7,800      | REDSHAD0W  | HOWTOSELL  | PILOT      | 0%
+7,753   | 7,750      | STEVE_H    |            | PILOT      | 0%
+7,702   | 7,700      | TELEPHREAK | N/A        | PILOT      | 0%
+7,400   | 7,400      | X1125      |            | PILOT      | 0%
+7,304   | 7,300      | NZ3        |            | PILOT -    | 6%
+7,303   | 7,300      | MUINO      | MUINO      | PILOT      | 0%
+7,301   | 7,300      | AL         | AL         | PILOT      | 0%
+7,301   | 7,300      | PINGU      |            | PILOT      | 0%
+7,203   | 7,200      | AKUREI     | GRMLIN     | PILOT      | 0%
+7,203   | 7,200      | TBL        |            | PILOT      | 0%
+7,202   | 7,200      | KOTOGLOTOV |            | PILOT      | 0%
+7,201   | 7,200      | MEINRAD    |            | PILOT      | 0%
+7,201   | 7,200      | F00BAR     | F00        | PILOT -    | 6%
+7,201   | 7,200      | MMISC      |            | PILOT -    | 6%
+7,201   | 7,200      | HIGHLAND   |            | PILOT      | 0%
+7,106   | 7,100      | FLORENCE   | FLORE-SOLO | PILOT      | 0%
+7,102   | 7,100      | X          | POCKETLINT | PILOT      | 0%
+7,102   | 7,100      | OK         | ROSIN      | PILOT      | 0%
+7,101   | 7,100      | AMM        |            | PILOT      | 0%
+7,005   | 7,000      | RUPICAPRA  | RED        | PILOT -    | 6%
+7,005   | 7,000      | MSWW       | INTFICTION | PILOT      | 0%
+7,005   | 7,000      | VANS       | FABCOLLAB  | PILOT      | 0%
+7,004   | 7,000      | XAR        |            | PILOT -    | 6%
+7,003   | 7,000      | OONG2GEI   |            | PILOT -    | 6%
+7,003   | 7,000      | R1NA       |            | PILOT -    | 6%
+7,003   | 7,000      | PLAHH      | PLAHH      | PILOT      | 0%
+7,003   | 7,000      | LAMIRADA   | SUSHIES    | PILOT -    | 6%
+7,003   | 7,000      | FENRIR     | SUSHIS     | PILOT -    | 6%
+7,003   | 7,000      | DEBRECINKA | DEBRECINKA | PILOT      | 0%
+7,003   | 7,000      | FORCE600   |            | PILOT      | 0%
+7,002   | 7,000      | TANNFEE    | DENT-PSY   | PILOT -    | 6%
+7,002   | 7,000      | RENKO      | RENTONIK   | PILOT      | 0%
+7,002   | 7,000      | TILLEWOLLE |            | PILOT      | 0%
+7,002   | 7,000      | KKK        | COL        | PILOT      | 0%
+7,002   | 7,000      | XOR        | 37C3       | PILOT -    | 6%
+7,002   | 7,000      | MTROJNAR   |            | PILOT      | 0%
+7,002   | 7,000      | MOE        |            | PILOT      | 0%
+7,002   | 7,000      | JONAS      |            | PILOT      | 0%
+7,002   | 7,000      | SASH       | STS        | PILOT      | 0%
+7,001   | 7,000      | APERO      | RED        | PILOT      | 0%
+7,001   | 7,000      | JAN386     | NO TEAM    | PILOT      | 0%
+7,001   | 7,000      | XAERO      |            | PILOT      | 0%
+7,001   | 7,000      | MK_AGENT_0 |            | PILOT      | 0%
+7,001   | 7,000      | PETERWHITE |            | PILOT      | 0%
+7,001   | 7,000      | DIFFICILE  | LAINS      | PILOT -    | 6%
+7,001   | 7,000      | STIVI1     | STIVI1     | PILOT      | 0%
+7,001   | 7,000      | MAGENTA252 | VOGONPOETS | PILOT      | 0%
+7,001   | 7,000      | LEONARDPOH | FUTEV      | PILOT      | 0%
+7,001   | 7,000      | DESIATO    | DISASTER   | PILOT      | 0%
+7,000   | 7,000      | HITCHCOCK  |            | PILOT      | 0%
+7,000   | 7,000      | OHUF       |            | PILOT      | 0%
+7,000   | 7,000      | BARF       |            | PILOT      | 0%
+7,000   | 7,000      | OWICCA     | -          | PILOT -    | 6%
+7,000   | 7,000      | PITR       |            | PILOT      | 0%
+7,000   | 7,000      | BIT_DRIFTE | RENTONIK   | PILOT      | 0%
+6,904   | 6,900      | YOUR_MOM   | OUR_MOM    | PILOT      | 0%
+6,902   | 6,900      | FIREWULF   | CHAOSFURS  | PILOT      | 0%
+6,900   | 6,900      | BOOKHOUSEB |            | PILOT      | 0%
+6,802   | 6,800      | TSTONE     | DEGU       | PILOT      | 0%
+6,802   | 6,800      | MANDY      |            | PILOT      | 0%
+6,801   | 6,800      | KOPFPIRAT  | ROSIN      | PILOT      | 0%
+6,705   | 6,700      | MACBACHI   | 37TEA3     | PILOT      | 0%
+6,704   | 6,700      | ISOPODS    | ISOPODS    | PILOT      | 0%
+6,703   | 6,700      | DOUGLAS    | 37TEA3     | PILOT      | 0%
+6,702   | 6,700      | ZIMBO      | XXX        | PILOT      | 0%
+6,702   | 6,700      | KALA       |            | PILOT      | 0%
+6,701   | 6,700      | DRALIS     |            | PILOT      | 0%
+6,701   | 6,700      | FLOPPERLAR | LARRYS     | PILOT      | 0%
+6,701   | 6,700      | QYLISS     |            | PILOT      | 0%
+6,603   | 6,600      | HOPFEN     | MALZ       | PILOT      | 0%
+6,601   | 6,600      | LOTTOCOP   | GURKENSAFT | PILOT      | 0%
+6,600   | 3,300      | BLASTONE   |            | PILOT -    | 13%
+6,502   | 6,500      | ULTRA      | AAAAAAAAAA | PILOT -    | 6%
+6,502   | 6,500      | ESTRAGON   | ESTRAGON   | PILOT      | 0%
+6,501   | 6,500      | SM1487     | NEW_TEAM   | PILOT      | 0%
+6,501   | 6,500      | MSDD       | NOTEAM     | PILOT      | 0%
+6,501   | 6,500      | PIMPKO     | POTATOES   | PILOT      | 0%
+6,500   | 6,500      | BUFFET     | KITTIES    | PILOT      | 0%
+6,401   | 6,400      | GABBER     |            | PILOT      | 0%
+6,301   | 6,300      | ONF        | KIMONA     | PILOT      | 0%
+6,202   | 6,200      | OBERON     |            | PILOT      | 0%
+6,202   | 6,200      | BARSIK     |            | PILOT      | 0%
+6,201   | 6,200      | PSYCH23    | RED        | PILOT      | 0%
+6,201   | 6,200      | ARCHBYTHEW |            | PILOT      | 0%
+6,201   | 6,200      | HENNRIX    | ABC        | PILOT      | 0%
+6,105   | 6,100      | JOFE       |            | PILOT -    | 6%
+6,102   | 6,100      | PLOP       | PLOP       | PILOT      | 0%
+6,102   | 6,100      | NADA       | X          | PILOT      | 0%
+6,101   | 6,100      | XYX        | NONE       | PILOT      | 0%
+6,101   | 6,100      | KINDPERSON | RISSE      | PILOT      | 0%
+6,101   | 6,100      | GALLIUM    |            | PILOT      | 0%
+6,101   | 6,100      | PINK       | PINK TEAM  | PILOT      | 0%
+6,101   | 6,100      | LILMINECRA | MINECRACK  | PILOT      | 0%
+6,101   | 6,100      | XLUPY      | FLIPPER    | PILOT      | 0%
+6,100   | 6,100      | K4002      |            | PILOT      | 0%
+6,002   | 6,000      | LAURA      | SNEKATTEK  | PILOT      | 0%
+6,002   | 6,000      | HIMSELFORA | NUMBERWANG | PILOT      | 0%
+6,002   | 6,000      | ELSCHORSCH | SCHORSCH   | PILOT      | 0%
+6,001   | 6,000      | SWEDISH_CH | NOPE       | PILOT      | 0%
+6,001   | 6,000      | RMRF09     |            | PILOT      | 0%
+6,001   | 6,000      | TOTOISHERE | RENTONIK   | PILOT      | 0%
+6,000   | 6,000      | DER_TEST   | DER_TEST   | PILOT      | 0%
+5,908   | 5,900      | ANNEWITHAN | AVONLEA    | PILOT      | 0%
+5,901   | 5,900      | PAL        | BELLMAN    | PILOT      | 0%
+5,901   | 5,900      | IRRYK      |            | PILOT      | 0%
+5,901   | 5,900      | SUMPFHEXE  | COOL_CDE   | PILOT      | 0%
+5,900   | 5,900      | ASAYU      |            | PILOT      | 0%
+5,900   | 5,900      | JOEHANNES  | JPGIES     | PILOT      | 0%
+5,801   | 5,800      | PCGEIST    |            | PILOT      | 0%
+5,801   | 5,800      | METIX      | ETIX       | PILOT      | 0%
+5,801   | 5,800      | SEBASTIAN  | ELSBURG&CO | PILOT -    | 6%
+5,800   | 5,800      | NOREALFACT | NFACTEAM   | PILOT      | 0%
+5,702   | 5,700      | ARKSTAR    | ELSBURG&CO | PILOT      | 0%
+5,702   | 5,700      | KONEJO     | SPANIARDS  | PILOT      | 0%
+5,702   | 5,700      | CYCLOP     |            | PILOT -    | 6%
+5,702   | 5,700      | VAV        |            | PILOT      | 0%
+5,702   | 5,700      | TT         | TT         | PILOT      | 0%
+5,701   | 5,700      | FHIDALG0   |            | PILOT      | 0%
+5,700   | 5,700      | R007D4NC3  |            | PILOT      | 0%
+5,602   | 5,600      | NANNICH    | NANNICH    | PILOT      | 0%
+5,602   | 5,600      | ARCTU5D    |            | PILOT -    | 6%
+5,601   | 5,600      | BOYNOWONDE |            | PILOT      | 0%
+5,600   | 5,600      | ELI        | KC         | PILOT      | 0%
+5,600   | 5,600      | THEWEGGEL  |            | PILOT      | 0%
+5,504   | 5,500      | MINECRACK  | MINECRACK  | PILOT      | 0%
+5,502   | 5,500      | FRIZI      |            | PILOT      | 0%
+5,502   | 5,500      | GERD       | GLHF       | PILOT      | 0%
+5,501   | 5,500      | OI         | OHOH       | PILOT      | 0%
+5,501   | 5,500      | ENRICOG    | INTENTA    | PILOT      | 0%
+5,501   | 5,500      | GREGOR     |            | PILOT      | 0%
+5,500   | 5,500      | DEADSHAMAN | SHAMANS    | PILOT      | 0%
+5,500   | 5,500      | NUMBER3    | PICKNICK   | PILOT      | 0%
+5,401   | 5,400      | CORN       | JUSTCORN   | PILOT      | 0%
+5,401   | 5,400      | X0         |            | PILOT      | 0%
+5,303   | 5,300      | ANURIL     | TVPN       | PILOT      | 0%
+5,303   | 5,300      | VILLROS    | SKIPROBOT  | PILOT      | 0%
+5,302   | 5,300      | BASH       |            | PILOT -    | 6%
+5,302   | 5,300      | OOKKEE     |            | PILOT      | 0%
+5,301   | 5,300      | INTELSAMUR | ROCKET_LED | PILOT      | 0%
+5,301   | 5,300      | REGEX      |            | PILOT      | 0%
+5,203   | 5,200      | HESMON     | PHARSIDE   | PILOT      | 0%
+5,203   | 5,200      | STORMGROOM | SGSOLO     | PILOT -    | 6%
+5,203   | 5,200      | FOXXYLADDY | ASD        | PILOT      | 0%
+5,202   | 5,200      | DPTR       |            | PILOT      | 0%
+5,201   | 5,200      | MARUTUX    |            | PILOT      | 0%
+5,102   | 5,100      | NULLABLE   |            | PILOT -    | 6%
+5,102   | 5,100      | SUMM0NE    | D-VICES    | PILOT      | 0%
+5,101   | 5,100      | GOATS      |            | PILOT      | 0%
+5,002   | 5,000      | CH         |            | PILOT      | 0%
+5,001   | 5,000      | PAUL       |            | PILOT -    | 6%
+5,001   | 5,000      | ISER       | KC         | PILOT      | 0%
+5,000   | 5,000      | ZAKX       |            | PILOT      | 0%
+4,900   | 4,900      | RIC23      | N0TEAM     | PILOT      | 0%
+4,801   | 4,800      | A3NEA      | NONE       | PILOT      | 0%
+4,801   | 4,800      | GREY_HAT   |            | PILOT -    | 6%
+4,800   | 4,800      | SPECTAT0R  |            | PILOT      | 0%
+4,704   | 4,700      | TAUCHER56  |            | PILOT      | 0%
+4,702   | 4,700      | DEMOL3301  | TBW/DIV.66 | PILOT      | 0%
+4,702   | 4,700      | EPOXI      |            | PILOT      | 0%
+4,701   | 4,700      | PATTY      | BOGONAUTEN | PILOT      | 0%
+4,602   | 4,600      | CTRLFREAK  | GRPHOMO    | PILOT      | 0%
+4,601   | 4,600      | TEST11     |            | PILOT      | 0%
+4,601   | 4,600      | ZIM        | X          | PILOT      | 0%
+4,502   | 4,500      | BREITSAMER | HADIKO     | PILOT      | 0%
+4,501   | 4,500      | PARZI      | BLUB       | PILOT      | 0%
+4,500   | 4,500      | NICOLE     | YUKIDOG    | PILOT      | 0%
+4,300   | 4,300      | P42NE      |            | PILOT -    | 6%
+4,203   | 4,200      | MEGANETJES |            | PILOT      | 0%
+4,202   | 4,200      | TDEC       |            | PILOT      | 0%
+4,201   | 4,200      | MRSEP      | CCC        | PILOT      | 0%
+4,201   | 4,200      | N4NNERL    |            | PILOT      | 0%
+4,200   | 2,100      | SOMEARA    | FNORD39    | LEVEL 2    | 13%
+4,100   | 4,100      | JMH1042    | JMH1042    | PILOT      | 0%
+4,002   | 4,000      | AH11       | DIE_NORM   | PILOT      | 0%
+4,001   | 4,000      | HOERSAMU   | CARSTEN    | PILOT      | 0%
+4,001   | 4,000      | BBLINKY    | CRITMYCLIT | PILOT      | 0%
+4,001   | 4,000      | ELIZA      | JOINME     | PILOT      | 0%
+4,000   | 4,000      | SPEZIALK   | KEWL       | PILOT -    | 6%
+3,901   | 3,900      | NONA       | NONE       | PILOT      | 0%
+3,901   | 3,900      | BEEF       |            | PILOT      | 0%
+3,702   | 3,700      | SILICIO    |            | PILOT      | 0%
+3,701   | 3,700      | TUXPOWERED | VOGONPOETS | PILOT      | 0%
+3,700   | 3,700      | PROKRASTI  |            | PILOT      | 0%
+3,700   | 3,700      | CYBERVEGAN | CYBERVEGAN | PILOT      | 0%
+3,502   | 3,500      | JIMBO      | PI-101     | PILOT -    | 6%
+3,502   | 3,500      | BORGMAN    | BORG1      | PILOT      | 0%
+3,501   | 3,500      | DARKNESS   | GEMINEYE   | PILOT      | 0%
+3,501   | 3,500      | ADMIN      |            | PILOT      | 0%
+3,403   | 3,400      | NOP        |            | PILOT      | 0%
+3,402   | 3,400      | THREEFX    | HOWTOTELL  | PILOT      | 0%
+3,400   | 3,400      | PANDA      | PANDA ROUX | PILOT      | 0%
+3,400   | 3,400      | CYBERSMART |            | PILOT      | 0%
+3,400   | 3,400      | CYCHEAL    | NO-TEAM    | PILOT      | 0%
+3,302   | 3,300      | ANTONIIO   | GUANACOS   | PILOT      | 0%
+3,102   | 3,100      | ABC        |            | PILOT      | 0%
+3,100   | 3,100      | FUCKUP     | TEAM-FCK   | PILOT      | 0%
+3,100   | 3,100      | FBN        |            | PILOT      | 0%
+3,000   | 3,000      | LUGOSUS    | SOLO1326   | PILOT      | 0%
+2,900   | 2,900      | AAAA       |            | PILOT      | 0%
+2,804   | 2,800      | ZFO        | A          | PILOT      | 0%
+2,803   | 2,800      | MWDT       |            | PILOT      | 0%
+2,802   | 2,800      | RT         | NO         | PILOT      | 0%
+2,801   | 2,800      | JUL4       | LOLLIOPS   | PILOT      | 0%
+2,800   | 2,800      | PSYCLOPS   | PSYCLOPS   | PILOT      | 0%
+2,800   | 2,800      | ABC123     |            | PILOT      | 0%
+2,800   | 2,800      | JAYDAMN    |            | PILOT      | 0%
+2,702   | 2,700      | KIRBY4POTU | CHEESUS    | PILOT      | 0%
+2,701   | 2,700      | RUEBEZAHL  | SCHRATE    | PILOT      | 0%
+2,701   | 2,700      | MERRITT    |            | PILOT      | 0%
+2,700   | 2,700      | THEGUY     | THEGUYS    | PILOT      | 0%
+2,700   | 2,700      | TOOK       | S23        | PILOT      | 0%
+2,700   | 2,700      | BOOB       | BOOBS      | PILOT      | 0%
+2,700   | 2,700      | LU         |            | PILOT      | 0%
+2,700   | 900        | PANSALOT   | CENTURION  | LEVEL 3    | 20%
+2,602   | 2,600      | QWERTOO    | KABELJAU   | PILOT      | 0%
+2,601   | 2,600      | DY5FUNCTIO | GRMLIN     | PILOT      | 0%
+2,600   | 2,600      | ZWICKMUELL | UNKNOWN    | PILOT      | 0%
+2,600   | 2,600      | NORD       |            | PILOT      | 0%
+2,503   | 2,500      | GUSTAV     | HAUSSCHUHE | PILOT      | 0%
+2,502   | 2,500      | ONEON      | TVPN       | PILOT      | 0%
+2,500   | 2,500      | T3K        |            | PILOT      | 0%
+2,500   | 2,500      | BCKPFF     | OHOH       | PILOT      | 0%
+2,500   | 2,500      | MGB        |            | PILOT      | 0%
+2,402   | 2,400      | DADA2023   |            | EVALUATEE  | 0%
+2,402   | 2,400      | XXXXXX     |            | EVALUATEE  | 0%
+2,402   | 2,400      | XXXXXX     |            | EVALUATEE  | 0%
+2,401   | 2,400      | BLAZR      |            | EVALUATEE  | 0%
+2,401   | 2,400      | RESU       |            | EVALUATEE  | 0%
+2,401   | 2,400      | CB         | CB         | EVALUATEE  | 0%
+2,400   | 2,400      | SYNTHIE98  |            | EVALUATEE  | 0%
+2,400   | 2,400      | WISEWOMAN  | 37C3       | EVALUATEE  | 0%
+2,400   | 2,400      | BIGFUZ     | NO_ALCOHOL | EVALUATEE  | 0%
+2,400   | 800        | GLOMAR     | CYLON      | LEVEL 3    | 20%
+2,303   | 2,300      | SWISS_CHEE |            | EVALUATEE  | 0%
+2,303   | 2,300      | LSM        | MINDWAVE   | EVALUATEE  | 0%
+2,301   | 2,300      | ELF41      | ELF41      | EVALUATEE  | 0%
+2,300   | 2,300      | AJUICE     |            | EVALUATEE  | 0%
+2,300   | 2,300      | CHISHOLM   |            | EVALUATEE  | 0%
+2,202   | 2,200      | B2EN       | B48        | EVALUATEE  | 0%
+2,202   | 2,200      | JXN        |            | EVALUATEE  | 0%
+2,201   | 2,200      | DIDUMDIDA  | WIKIPAKA   | EVALUATEE  | 0%
+2,201   | 2,200      | CELI       |           | EVALUATEE  | 0%
+2,200   | 2,200      | TOANDY     | ANDY       | EVALUATEE  | 0%
+2,200   | 2,200      | EEMELI     |            | EVALUATEE  | 0%
+2,101   | 2,100      | PERMCHAOS  |            | EVALUATEE  | 0%
+2,101   | 2,100      | ORUNITIA   |            | EVALUATEE  | 0%
+2,003   | 2,000      | NYKTOPHILI | KABELJAU   | EVALUATEE  | 0%
+2,002   | 2,000      | BASH786    | BASH       | EVALUATEE  | 0%
+2,001   | 2,000      | FATUNA     |            | EVALUATEE  | 0%
+2,001   | 2,000      | CCCC       | CCCC       | EVALUATEE  | 0%
+2,000   | 2,000      | ZAHL       |            | EVALUATEE  | 0%
+2,000   | 2,000      | KODAMA     | SPANIARDS  | EVALUATEE  | 0%
+1,901   | 1,900      | JESSE      |            | EVALUATEE  | 0%
+1,901   | 1,900      | AOS        |            | EVALUATEE  | 0%
+1,901   | 1,900      | NIMVEK     | 42         | EVALUATEE  | 0%
+1,900   | 1,900      | EO         |            | EVALUATEE  | 0%
+1,900   | 1,900      | ROCKY      | FUCKERS    | EVALUATEE  | 0%
+1,802   | 1,800      | BRIKK      | 1EYEDGOAT  | EVALUATEE  | 0%
+1,802   | 900        | ECOBOI     | ECOBOIS    | LEVEL 2    | 13%
+1,801   | 1,800      | TEMPLATE   | 0          | EVALUATEE  | 0%
+1,800   | 1,800      | WAVY       |            | EVALUATEE  | 0%
+1,701   | 1,700      | CYBERHAMO  | BOSANCI    | EVALUATEE  | 0%
+1,602   | 1,600      | KOKOTMET   | KOKOTARZ   | EVALUATEE  | 0%
+1,601   | 800        | REALD      | TMS        | LEVEL 2    | 13%
+1,600   | 800        | MARIN      | NO         | LEVEL 2    | 13%
+1,501   | 1,500      | LANDSHARK  | JUICEDMIND | EVALUATEE  | 0%
+1,401   | 1,400      | HESRAL     |            | EVALUATEE  | 0%
+1,201   | 1,200      | COOPERFRAU | KAECKERS   | EVALUATEE  | 0%
+1,100   | 1,100      | CARSTEN    |            | EVALUATEE  | 0%
+1,004   | 1,000      | EGAL42     | EGAL42     | EVALUATEE  | 0%
+1,003   | 1,000      | LSC64      | --HELP     | EVALUATEE  | 0%
+1,002   | 1,000      | NEO        |            | EVALUATEE  | 0%
+1,002   | 1,000      | KOALAJOE23 |            | EVALUATEE  | 0%
+1,002   | 1,000      | LUO        |            | EVALUATEE  | 0%
+1,002   | 1,000      | L          | LLL        | EVALUATEE  | 0%
+1,002   | 1,000      | CRYPTOK    | CRYPTOK    | LEVEL 1    | 6%
+1,002   | 1,000      | BARRY      | SPACEWAR   | EVALUATEE  | 0%
+1,002   | 1,000      | RHELMS     |            | LEVEL 1    | 6%
+1,001   | 1,000      | DENIZ      | JAZZCATZZ  | EVALUATEE  | 0%
+1,001   | 1,000      | Z          | Z          | EVALUATEE  | 0%
+1,001   | 1,000      | JKV        |            | EVALUATEE  | 0%
+1,001   | 1,000      | XU         |            | EVALUATEE  | 0%
+1,001   | 1,000      | CORVUS     | BUGFISH    | EVALUATEE  | 0%
+1,001   | 1,000      | MARKUS     |            | EVALUATEE  | 0%
+1,001   | 1,000      | ROBOCAP    |            | EVALUATEE  | 0%
+1,001   | 1,000      | LUFTLOCH   |            | EVALUATEE  | 0%
+1,001   | 1,000      | CHICKENWIN | CWING      | EVALUATEE  | 0%
+1,001   | 1,000      | ORGANIC    | TEAM0      | EVALUATEE  | 0%
+1,001   | 1,000      | SCHNILS    | TEAM NAME  | EVALUATEE  | 0%
+1,001   | 1,000      | UCAKSIZ    | SIYAH      | EVALUATEE  | 0%
+1,001   | 1,000      | CITRUS     | IDK        | EVALUATEE  | 0%
+1,001   | 1,000      | USO        | USO        | EVALUATEE  | 0%
+1,001   | 1,000      | FRANK      |            | EVALUATEE  | 0%
+1,001   | 1,000      | FLOKATHI   |            | EVALUATEE  | 0%
+1,001   | 1,000      | ELASTICSAF |            | EVALUATEE  | 0%
+1,001   | 1,000      | CPV        |            | EVALUATEE  | 0%
+1,001   | 1,000      | CGS        |            | EVALUATEE  | 0%
+1,001   | 1,000      | BLITZENCHI |            | EVALUATEE  | 0%
+1,001   | 1,000      | UBLORO     |            | EVALUATEE  | 0%
+1,001   | 1,000      | MKULTRA    | CON        | EVALUATEE  | 0%
+1,001   | 1,000      | OSPREY     |            | EVALUATEE  | 0%
+1,001   | 1,000      | DARSES     |            | EVALUATEE  | 0%
+1,001   | 1,000      | MONKEY2P2  |            | EVALUATEE  | 0%
+1,001   | 1,000      | ANKA       |            | LEVEL 1    | 6%
+1,001   | 1,000      | PAGLEN     |            | EVALUATEE  | 0%
+1,001   | 1,000      | PJOTRS72   | BND        | EVALUATEE  | 0%
+1,001   | 1,000      | ZEMBERLIE  | TEAM NAME  | EVALUATEE  | 0%
+1,001   | 1,000      | TIKE       |            | EVALUATEE  | 0%
+1,001   | 1,000      | JOHN       |            | EVALUATEE  | 0%
+1,001   | 1,000      | F4LKSCH1L  | N0N3       | EVALUATEE  | 0%
+1,001   | 1,000      | YANKO397   |            | EVALUATEE  | 0%
+1,001   | 1,000      | LOLXD      | 23         | EVALUATEE  | 0%
+1,001   | 1,000      | BZTKE      |            | EVALUATEE  | 0%
+1,001   | 1,000      | BEEN       |            | EVALUATEE  | 0%
+1,001   | 1,000      | RMF        | NUCDAWN    | EVALUATEE  | 0%
+1,001   | 1,000      | SKETCH     | ZOO        | EVALUATEE  | 0%
+1,001   | 1,000      | DEMO_IC    |            | LEVEL 1    | 6%
+1,001   | 1,000      | GAG_TEST   |            | EVALUATEE  | 0%
+1,000   | 1,000      | JANA       |            | EVALUATEE  | 0%
+1,000   | 1,000      | CATTUS     | SPIRIT     | EVALUATEE  | 0%
+1,000   | 1,000      | PPBIG      | CYBERELFEN | LEVEL 1    | 6%
+1,000   | 1,000      | MADMATE    | HACKNOLOGY | EVALUATEE  | 0%
+1,000   | 1,000      | NILS42     |            | EVALUATEE  | 0%
+1,000   | 1,000      | KARODA724  | PAYBACKENT | EVALUATEE  | 0%
+1,000   | 1,000      | BOOOURNS   |            | EVALUATEE  | 0%
+1,000   | 1,000      | RODENT     |            | EVALUATEE  | 0%
+1,000   | 1,000      | PERSPEX    | LASERDINO  | EVALUATEE  | 0%
+1,000   | 1,000      | RDCTFVYGB  |            | EVALUATEE  | 0%
+1,000   | 1,000      | EQFBM      | DIE_NORM   | EVALUATEE  | 0%
+1,000   | 1,000      | SPEEDY     |            | EVALUATEE  | 0%
+1,000   | 1,000      | TEST22     |            | EVALUATEE  | 0%
+1,000   | 1,000      | TESTER     |            | EVALUATEE  | 0%
+1,000   | 1,000      | Z3R0C001   | -          | EVALUATEE  | 0%
+1,000   | 1,000      | REA        | REA        | EVALUATEE  | 0%
+1,000   | 1,000      | KAP        | VAVA       | EVALUATEE  | 0%
+903     | 900        | MIAOSKI    | GSM        | EVALUATEE  | 0%
+903     | 900        | BARABASZ   |            | LEVEL 1    | 6%
+902     | 900        | HANK       | WINDHOES   | EVALUATEE  | 0%
+902     | 900        | AINDRIAS   | TOG        | EVALUATEE  | 0%
+902     | 900        | JOHNDOE    | GO         | EVALUATEE  | 0%
+902     | 900        | CCC37      |            | EVALUATEE  | 0%
+902     | 900        | PROB       | VOICEANALY | EVALUATEE  | 0%
+902     | 900        | MAXX       |            | EVALUATEE  | 0%
+902     | 900        | MICKSER    |            | EVALUATEE  | 0%
+902     | 900        | HOSCHIEKOP |            | EVALUATEE  | 0%
+902     | 900        | EGRO       | EGRO       | EVALUATEE  | 0%
+902     | 900        | SNAKE      | ELSBURG&CO | EVALUATEE  | 0%
+902     | 900        | OPEN7655   |            | LEVEL 1    | 6%
+902     | 900        | BONOBO     | HERINGE    | EVALUATEE  | 0%
+902     | 900        | AHOUBEN    | GANGOF4    | EVALUATEE  | 0%
+902     | 900        | ANKE       |            | EVALUATEE  | 0%
+902     | 900        | TOFUROCKET |            | EVALUATEE  | 0%
+901     | 900        | OLMECA     |            | EVALUATEE  | 0%
+901     | 900        | TASKZERO   | SPF-13     | EVALUATEE  | 0%
+901     | 900        | DAVID      | PEACENIX   | EVALUATEE  | 0%
+901     | 900        | ARTEMIS    | CLAUS      | EVALUATEE  | 0%
+901     | 900        | PYSEN      | SOLO       | EVALUATEE  | 0%
+901     | 900        | THOM       | RED        | EVALUATEE  | 0%
+901     | 900        | NAJYOKO    | WINWINWIN  | EVALUATEE  | 0%
+901     | 900        | BEEFSUPREM |            | EVALUATEE  | 0%
+901     | 900        | SHARK      | TEAM HAI   | EVALUATEE  | 0%
+901     | 900        | JEOE       | JEDI       | EVALUATEE  | 0%
+901     | 900        | WEASONE    |            | EVALUATEE  | 0%
+901     | 900        | CD         | CD         | EVALUATEE  | 0%
+901     | 900        | MOWGLI     |            | EVALUATEE  | 0%
+901     | 900        | IJON       |            | EVALUATEE  | 0%
+901     | 900        | GRUNTX     | CRKD       | EVALUATEE  | 0%
+901     | 900        | DZ16       |            | EVALUATEE  | 0%
+901     | 900        | MINDSCAPE  |            | EVALUATEE  | 0%
+901     | 900        | YAKUB      | HSP        | EVALUATEE  | 0%
+901     | 900        | DNICK      |            | EVALUATEE  | 0%
+901     | 900        | SNEGOW     |            | EVALUATEE  | 0%
+901     | 900        | BRIGHTMOON | MOON       | EVALUATEE  | 0%
+901     | 900        | MA22       |            | EVALUATEE  | 0%
+901     | 900        | BLACKSHORE | X          | EVALUATEE  | 0%
+901     | 900        | ANT        | ONIONCLSTR | EVALUATEE  | 0%
+901     | 900        | HANHOSCHEI | FOOFIGHTER | EVALUATEE  | 0%
+901     | 900        | LEO92      | LEO        | EVALUATEE  | 0%
+901     | 900        | DA_DAN     | D3D        | EVALUATEE  | 0%
+901     | 900        | STALIN     |            | EVALUATEE  | 0%
+901     | 900        | SJAKIESJAA | SJAAKERTS  | EVALUATEE  | 0%
+901     | 900        | JCD        | UNATCO     | EVALUATEE  | 0%
+901     | 900        | ABD99      | ABD        | EVALUATEE  | 0%
+901     | 900        | PIPPOSOLO  | SIBILLINI  | EVALUATEE  | 0%
+901     | 900        | MACMAN_HH  |            | EVALUATEE  | 0%
+901     | 900        | OLKO       | C2BANDE    | EVALUATEE  | 0%
+901     | 900        | KORMANN    |            | EVALUATEE  | 0%
+901     | 900        | SCHABILLY  |            | EVALUATEE  | 0%
+901     | 900        | EDNE       |            | EVALUATEE  | 0%
+901     | 900        | DEX        |            | EVALUATEE  | 0%
+901     | 900        | FLAUSCHI   | FLAUSCH    | EVALUATEE  | 0%
+901     | 900        | PTR        | A          | EVALUATEE  | 0%
+901     | 900        | DOGMA      |            | EVALUATEE  | 0%
+901     | 900        | BASH9      | THEUNKNOWN | EVALUATEE  | 0%
+901     | 900        | ZRANG      | SNATCHER   | EVALUATEE  | 0%
+901     | 900        | ANTITREE   |            | EVALUATEE  | 0%
+901     | 900        | KIRKWOOD   | SQUIRREL   | EVALUATEE  | 0%
+900     | 900        | SONDER     |            | EVALUATEE  | 0%
+900     | 900        | GLUEFF     |            | EVALUATEE  | 0%
+900     | 900        | MATDEF     |            | EVALUATEE  | 0%
+900     | 900        | CLUNG      |            | EVALUATEE  | 0%
+900     | 900        | TS         | SAURIDAE   | EVALUATEE  | 0%
+900     | 900        | TAMER      | TAMER      | EVALUATEE  | 0%
+900     | 900        | ALEPH      | PANORAMIC  | EVALUATEE  | 0%
+900     | 900        | CODEKNIGHT |            | EVALUATEE  | 0%
+900     | 900        | LANGAUSD   |            | EVALUATEE  | 0%
+900     | 900        | OS10000    | TRANSLATOR | EVALUATEE  | 0%
+900     | 900        | ULYSES     | ΑΠΟΣΤΟΛΉ   | EVALUATEE  | 0%
+900     | 900        | U9200      | BLUE       | EVALUATEE  | 0%
+900     | 900        | BAIN       |            | EVALUATEE  | 0%
+900     | 900        | OBI        |            | EVALUATEE  | 0%
+900     | 900        | T1MB0      | T1MB0      | EVALUATEE  | 0%
+900     | 900        | MRV001     |            | EVALUATEE  | 0%
+900     | 900        | SMNB       | DEVNULL    | EVALUATEE  | 0%
+900     | 900        | RAKETENDAV | LOLLIOPS   | EVALUATEE  | 0%
+900     | 900        | PO210      | OPERATIONS | EVALUATEE  | 0%
+900     | 900        | M43        | S4RGN4GEL  | EVALUATEE  | 0%
+900     | 900        | GAUS       | 1903       | EVALUATEE  | 0%
+900     | 900        | ANTIMALTER |            | EVALUATEE  | 0%
+900     | 900        | N1NGU      |            | EVALUATEE  | 0%
+900     | 900        | BRIANBOUCH |            | EVALUATEE  | 0%
+803     | 800        | XT0NK      | XT0NK      | LEVEL 1    | 6%
+803     | 800        | SHADOE     |            | EVALUATEE  | 0%
+803     | 800        | HARITO     | SPANIARDS  | EVALUATEE  | 0%
+802     | 800        | RATOBOT    | RATPACK    | EVALUATEE  | 0%
+802     | 800        | ASHR       | ASHR0      | EVALUATEE  | 0%
+802     | 800        | PANICKLY   | TEAM       | EVALUATEE  | 0%
+802     | 800        | SEDE       | Q          | EVALUATEE  | 0%
+802     | 800        | BUCKAROO9  | GUEST      | EVALUATEE  | 0%
+802     | 800        | BLORK      |            | EVALUATEE  | 0%
+802     | 800        | HAGRAWUK   |            | EVALUATEE  | 0%
+802     | 800        | ELEKTROWOL | PSY        | EVALUATEE  | 0%
+802     | 800        | PAWAL      | TELEFON    | LEVEL 1    | 6%
+802     | 800        | CAFFEINATE | YOUNGTURKS | EVALUATEE  | 0%
+802     | 800        | YUL        |            | EVALUATEE  | 0%
+801     | 800        | NEWK       | KIKA       | EVALUATEE  | 0%
+801     | 800        | UZANTO     | MENTALISTS | EVALUATEE  | 0%
+801     | 800        | BBBB       |            | EVALUATEE  | 0%
+801     | 800        | DEXRUUS    | WWL        | EVALUATEE  | 0%
+801     | 800        | JOANWHY    |            | EVALUATEE  | 0%
+801     | 800        | KAFKA      |            | EVALUATEE  | 0%
+801     | 800        | CRANE      | CRANE      | EVALUATEE  | 0%
+801     | 800        | RAMOLOTOV  | WINDHOES   | EVALUATEE  | 0%
+801     | 800        | S3MILLA    | MEE        | EVALUATEE  | 0%
+801     | 800        | POOPY      |            | EVALUATEE  | 0%
+801     | 800        | TANIS      |            | EVALUATEE  | 0%
+801     | 800        | PAVEL      | NONE       | EVALUATEE  | 0%
+801     | 800        | ADELHOLTZ  | YMIR       | EVALUATEE  | 0%
+801     | 800        | SINBINSAM  | CREAM      | EVALUATEE  | 0%
+801     | 800        | ORANGEPOP  | BRAUSE     | EVALUATEE  | 0%
+801     | 800        | VDA        | A TEAM     | EVALUATEE  | 0%
+801     | 800        | ALB        | CREAM      | EVALUATEE  | 0%
+801     | 800        | GNORX      | FOCK       | EVALUATEE  | 0%
+801     | 800        | RAMA       | BUNNI      | EVALUATEE  | 0%
+801     | 800        | TOMSON     | MERVE      | EVALUATEE  | 0%
+801     | 800        | WHOAMI     |            | EVALUATEE  | 0%
+801     | 800        | ANDREI     | ORGANIZERS | EVALUATEE  | 0%
+801     | 800        | FATFCK     |            | EVALUATEE  | 0%
+801     | 800        | EURAX      |            | EVALUATEE  | 0%
+801     | 800        | ZEUS       |            | EVALUATEE  | 0%
+801     | 800        | CHAOS0815  |            | EVALUATEE  | 0%
+801     | 800        | BANANABREA | WUT        | EVALUATEE  | 0%
+801     | 800        | T3SCA      |            | EVALUATEE  | 0%
+801     | 800        | GOC4       | GNU        | EVALUATEE  | 0%
+801     | 800        | TACO       | NOTEAM     | EVALUATEE  | 0%
+801     | 800        | TREKNOR    | OBK        | EVALUATEE  | 0%
+801     | 800        | PYHY       | CYBRJÄGARE | EVALUATEE  | 0%
+801     | 800        | CHK42      |            | EVALUATEE  | 0%
+801     | 800        | ALTGR      |            | EVALUATEE  | 0%
+801     | 800        | DEEBEE_NL  |            | EVALUATEE  | 0%
+801     | 800        | DROPALOT   |            | EVALUATEE  | 0%
+801     | 800        | JAYFIGHT   | COINS      | EVALUATEE  | 0%
+801     | 800        | CLEMENS123 | MDCCC      | EVALUATEE  | 0%
+801     | 800        | CALLMECONN |            | EVALUATEE  | 0%
+801     | 800        | MEO        | TEAM-MEO   | EVALUATEE  | 0%
+801     | 800        | DECRYPTION |            | EVALUATEE  | 0%
+800     | 800        | ALPHONS    | RTFM       | EVALUATEE  | 0%
+800     | 800        | DIMIB      | NO-TEAM    | EVALUATEE  | 0%
+800     | 800        | MATTS      | SMASSIVE   | EVALUATEE  | 0%
+800     | 800        | JOSCH      |            | LEVEL 1    | 6%
+800     | 800        | EXTRALOOPI |            | EVALUATEE  | 0%
+800     | 800        | BD         |            | EVALUATEE  | 0%
+800     | 800        | ZEIK       | C2BANDE    | EVALUATEE  | 0%
+800     | 800        | NICO       | 37C3       | EVALUATEE  | 0%
+800     | 800        | LOREM24    |            | EVALUATEE  | 0%
+800     | 800        | ZUS        | SBG        | EVALUATEE  | 0%
+800     | 800        | JC         | JC         | EVALUATEE  | 0%
+800     | 800        | SDK        | ALIEN      | EVALUATEE  | 0%
+800     | 800        | ANDOR      | PIERDELACA | EVALUATEE  | 0%
+800     | 800        | ZPNEUN     |            | EVALUATEE  | 0%
+800     | 800        | PERPER     | GREEN      | EVALUATEE  | 0%
+800     | 800        | GRB        |            | EVALUATEE  | 0%
+800     | 800        | MIFRIE     | MYTEAM     | EVALUATEE  | 0%
+800     | 800        | DRYSDALE   | NONE       | EVALUATEE  | 0%
+800     | 800        | LL         | MICOPUNKS  | EVALUATEE  | 0%
+800     | 800        | MAGICSTER  | N/A        | EVALUATEE  | 0%
+800     | 800        | JABRONEY   |            | EVALUATEE  | 0%
+800     | 800        | UWE        | NONE       | EVALUATEE  | 0%
+800     | 800        | ZEROCOOL   |            | EVALUATEE  | 0%
+800     | 800        | KERBENZAHN |            | EVALUATEE  | 0%
+800     | 800        | MITNICK    |            | EVALUATEE  | 0%
+800     | 800        | HUPERTY    | MOXY       | EVALUATEE  | 0%
+800     | 800        | POWER      |            | EVALUATEE  | 0%
+800     | 800        | L3375B37H  |            | EVALUATEE  | 0%
+800     | 800        | THUNDERCAT | GRUUL      | LEVEL 1    | 6%
+800     | 800        | SERENDI    |            | EVALUATEE  | 0%
+703     | 700        | J0SH       | MINDWAVE   | EVALUATEE  | 0%
+703     | 700        | MKU        | MKU1       | EVALUATEE  | 0%
+702     | 700        | ELRIDO     |            | EVALUATEE  | 0%
+702     | 700        | CRANY      |            | EVALUATEE  | 0%
+701     | 700        | APFELPRESS |            | EVALUATEE  | 0%
+700     | 700        | SAEDELAERE |            | EVALUATEE  | 0%
+700     | 700        | VIC        | TEAMEINS   | EVALUATEE  | 0%
+700     | 700        | JR         |            | EVALUATEE  | 0%
+700     | 700        | MKIA       | TEST       | EVALUATEE  | 0%
+700     | 700        | DSCHUHA    |            | EVALUATEE  | 0%
+700     | 700        | IIII       |            | EVALUATEE  | 0%
+700     | 700        | NIELS      |            | EVALUATEE  | 0%
+700     | 700        | ANGROX     |            | EVALUATEE  | 0%
+700     | 700        | FNORDER123 |            | EVALUATEE  | 0%
+700     | 700        | NEM0X64    | NO         | EVALUATEE  | 0%
+700     | 700        | RDX        | TFA        | EVALUATEE  | 0%
+700     | 700        | WHOOTON    | RANCHERS   | EVALUATEE  | 0%
+700     | 700        | DREHTUER   |            | EVALUATEE  | 0%
+700     | 700        | ICH        |            | LEVEL 1    | 6%
+700     | 700        | LOHIKAEAER | TIGERHAI   | LEVEL 1    | 6%
+700     | 700        | ASDASD     | QUTIE_AM   | LEVEL 1    | 6%
+700     | 700        | GORBACHEV  | CCCP       | EVALUATEE  | 0%
+700     | 700        | DISCOSTU   |            | EVALUATEE  | 0%
+700     | 700        | MBS        | SORIALS    | EVALUATEE  | 0%
+700     | 700        | SITO       | SPAIN_JAK  | EVALUATEE  | 0%
+700     | 700        | NEG        |            | EVALUATEE  | 0%
+700     | 700        | CORNS      |            | EVALUATEE  | 0%
+700     | 700        | TLXS       | ??         | EVALUATEE  | 0%
+700     | 700        | RAM6Y      |            | EVALUATEE  | 0%
+700     | 700        | PESFREAK   |            | EVALUATEE  | 0%
+700     | 700        | KDM        |            | EVALUATEE  | 0%
+700     | 700        | DORI       |            | EVALUATEE  | 0%
+700     | 700        | MINTYLEMON |            | EVALUATEE  | 0%
+700     | 700        | ELPUNKT    |            | EVALUATEE  | 0%
+700     | 700        | FEDPIK     |            | EVALUATEE  | 0%
+700     | 700        | SKYSURFA   | ZER0NE     | EVALUATEE  | 0%
+700     | 700        | LUKASZETT  | AGLINK     | LEVEL 1    | 6%
+700     | 700        | FOOBAR     |            | EVALUATEE  | 0%
+700     | 700        | MALETE     |            | EVALUATEE  | 0%
+700     | 700        | APRIL      | APRIL      | EVALUATEE  | 0%
+700     | 700        | DARKMASTER |            | EVALUATEE  | 0%
+700     | 700        | DEFRED     |            | EVALUATEE  | 0%
+700     | 700        | CLIQHX     | OSOKATO    | EVALUATEE  | 0%
+700     | 700        | EMTEG      |            | EVALUATEE  | 0%
+700     | 700        | TRINITOR   | TRINITOR   | EVALUATEE  | 0%
+700     | 700        | D3VZER0    | OS13       | EVALUATEE  | 0%
+700     | 700        | AE37C3I    |            | EVALUATEE  | 0%
+700     | 700        | OELLPH     | 1          | EVALUATEE  | 0%
+700     | 700        | SNICK      | SNICK      | EVALUATEE  | 0%
+700     | 700        | BREADBOT   |            | EVALUATEE  | 0%
+602     | 600        | HYPER      |            | EVALUATEE  | 0%
+600     | 600        | SALERINA   | UNICORN    | EVALUATEE  | 0%
+600     | 600        | LBENEDIX   |            | EVALUATEE  | 0%
+600     | 600        | ETRTWR     |            | EVALUATEE  | 0%
+600     | 600        | JAMES      |            | EVALUATEE  | 0%
+600     | 600        | EDEX       |            | EVALUATEE  | 0%
+600     | 600        | JEREMIE    |            | EVALUATEE  | 0%
+600     | 600        | I          | I          | EVALUATEE  | 0%
+600     | 600        | KNOWLEDGE  | NAN        | EVALUATEE  | 0%
+600     | 600        | MACWINNIE  |            | EVALUATEE  | 0%
+600     | 600        | SLABBER    | SLABBERS   | EVALUATEE  | 0%
+600     | 600        | LORAX      | --HELP     | EVALUATEE  | 0%
+600     | 600        | KITTY      | BIGCATS    | EVALUATEE  | 0%
+600     | 600        | KARLKODE   |            | EVALUATEE  | 0%
+600     | 600        | CYBERJOSH  |            | EVALUATEE  | 0%
+600     | 600        | TESTTG     | TESTTG     | EVALUATEE  | 0%
+600     | 600        | SPY_04     | ROBO       | EVALUATEE  | 0%
+600     | 600        | VALE       |            | EVALUATEE  | 0%
+600     | 600        | JDOE       |            | EVALUATEE  | 0%
+600     | 600        | OMKLE      | 37C3       | EVALUATEE  | 0%
+600     | 600        | LAZYELEPHA |            | EVALUATEE  | 0%
+600     | 600        | SUPERNAUT2 | /DEV/BASE  | EVALUATEE  | 0%
+600     | 600        | JOSEBIENCH | CUTECUMBER | EVALUATEE  | 0%
+600     | 600        | UNIXCORN   | URLAB      | EVALUATEE  | 0%
+503     | 500        | SANT1AG0   | KEWL       | LEVEL 1    | 6%
+502     | 500        | LK         |            | EVALUATEE  | 0%
+502     | 500        | UAPARIT    | DPE        | LEVEL 1    | 6%
+501     | 500        | ROERT      |            | EVALUATEE  | 0%
+500     | 500        | FIRST      |            | EVALUATEE  | 0%
+500     | 500        | PEPPER     | PEPPER     | EVALUATEE  | 0%
+500     | 500        | BOFH       |            | EVALUATEE  | 0%
+500     | 500        | ADMIN3     |            | EVALUATEE  | 0%
+500     | 500        | TJ         |            | EVALUATEE  | 0%
+500     | 500        | ALREADY    |            | LEVEL 1    | 6%
+500     | 500        | PETRA      |            | EVALUATEE  | 0%
+500     | 500        | REIDJS     |            | EVALUATEE  | 0%
+500     | 500        | SPIPH      |            | EVALUATEE  | 0%
+500     | 500        | JTEK       | ROOT       | EVALUATEE  | 0%
+500     | 500        | PLAZA      | EPICFAIL   | EVALUATEE  | 0%
+500     | 500        | A          |            | EVALUATEE  | 0%
+500     | 500        | SPIP       |            | EVALUATEE  | 0%
+500     | 500        | LURK       |            | EVALUATEE  | 0%
+500     | 500        | THELEPI    | THELEPI    | EVALUATEE  | 0%
+500     | 500        | TESTTEST   |            | EVALUATEE  | 0%
+500     | 500        | PYR        | 471XX      | EVALUATEE  | 0%
+500     | 500        | MINA       | WEIRDOS    | EVALUATEE  | 0%
+500     | 500        | FAERIN     | C3FURS     | EVALUATEE  | 0%
+500     | 500        | ANYON      |            | EVALUATEE  | 0%
+500     | 500        | TOIXINHEAV |            | EVALUATEE  | 0%
+402     | 400        | OMENDARKLY | CMDBL      | EVALUATEE  | 0%
+400     | 400        | BDDS       | SBBS       | EVALUATEE  | 0%
+400     | 400        | PERRIN     |            | EVALUATEE  | 0%
+400     | 400        | THERW      | *          | EVALUATEE  | 0%
+400     | 400        | AARD       | PAC        | EVALUATEE  | 0%
+400     | 400        | RAUCH_SCHA | TEAMNAME   | EVALUATEE  | 0%
+400     | 400        | RAMON      | ELSBURG&CO | EVALUATEE  | 0%
+400     | 400        | COFFEEGRAP | BIG STONE  | EVALUATEE  | 0%
+400     | 400        | SUDO       |            | EVALUATEE  | 0%
+400     | 400        | BERGMUL    |            | EVALUATEE  | 0%
+400     | 400        | KAZONKY    | KAZONKY    | EVALUATEE  | 0%
+400     | 400        | HLYWA      |            | EVALUATEE  | 0%
+300     | 300        | ZOES       |            | EVALUATEE  | 0%
+300     | 300        | JAN        |            | EVALUATEE  | 0%
+300     | 300        | ANA        | SELF       | EVALUATEE  | 0%
+300     | 300        | CONFUZED   | TEAM RED   | EVALUATEE  | 0%
+300     | 300        | TORINE     |            | EVALUATEE  | 0%
+300     | 300        | J4NK       | J4NK       | EVALUATEE  | 0%
+200     | 200        | SCHNITZEL  | SCHNITZEL  | EVALUATEE  | 0%
+200     | 200        | TR1N0      | BEATROOT   | EVALUATEE  | 0%
+100     | 100        | PROFPATSCH | NOTEAM     | EVALUATEE  | 0%
+100     | 100        | PLB        | PLB        | EVALUATEE  | 0%
+100     | 100        | VONESPY    |            | EVALUATEE  | 0%
+6       | 0          | USER13304  | JUST ME    | MID LEVEL  | 33%
+6       | 0          | DAVIRUS    | DAVID2     | MID LEVEL  | 33%
+5       | 0          | FALK       | MINDWAVE   | LEVEL 1    | 6%
+5       | 0          | FUMBALOAOA | INTFICTION | ENROLLEE   | 0%
+4       | 0          | SHITGO     |            | LEVEL 1    | 6%
+4       | 0          | GNUDALF    | 37TEA3     | ENROLLEE   | 0%
+4       | 0          | TODDLD     | CYBERDYNE  | ENROLLEE   | 0%
+4       | 0          | IWNL       | IWNLORG    | ENROLLEE   | 0%
+4       | 0          | YOURUSERNA |            | ENROLLEE   | 0%
+4       | 0          | DROL       | PIPO       | LEVEL 1    | 6%
+4       | 0          | TROJAN     | TROJAN     | ENROLLEE   | 0%
+4       | 0          | V01D       |            | LEVEL 1    | 6%
+4       | 0          | SHOEBOX    |            | ENROLLEE   | 0%
+4       | 0          | PHK        |            | ENROLLEE   | 0%
+3       | 0          | PIX        |            | ENROLLEE   | 0%
+3       | 0          | JULES      | EXIT       | ENROLLEE   | 0%
+3       | 0          | TAKE2      |            | LEVEL 1    | 6%
+3       | 0          | ALBERTO    | TEAM33     | LEVEL 1    | 6%
+3       | 0          | BUDDHA     |            | LEVEL 1    | 6%
+3       | 0          | BYTEBAND1T |            | LEVEL 1    | 6%
+3       | 0          | PIETJEPUK  |            | ENROLLEE   | 0%
+3       | 0          | BLAH       |            | ENROLLEE   | 0%
+3       | 0          | KANER      |            | ENROLLEE   | 0%
+3       | 0          | TOOLMULE   | NONE       | ENROLLEE   | 0%
+3       | 0          | THW        |            | ENROLLEE   | 0%
+3       | 0          | MARTINIUS  |            | ENROLLEE   | 0%
+3       | 0          | ID         |            | ENROLLEE   | 0%
+3       | 0          | RID0R      |            | ENROLLEE   | 0%
+3       | 0          | SEI        | FREESIDE   | ENROLLEE   | 0%
+2       | 0          | ASKEFROSK  |            | ENROLLEE   | 0%
+2       | 0          | PEKKA      |            | LEVEL 2    | 13%
+2       | 0          | SAMSEPI0L  |            | ENROLLEE   | 0%
+2       | 0          | KABALAN    |            | ENROLLEE   | 0%
+2       | 0          | DAVIDH72   |            | ENROLLEE   | 0%
+2       | 0          | COON       | HS24       | ENROLLEE   | 0%
+2       | 0          | PASCAL     | NULL       | ENROLLEE   | 0%
+2       | 0          | SCREW      |            | LEVEL 1    | 6%
+2       | 0          | CSA        |            | LEVEL 1    | 6%
+2       | 0          | DORKHOLM   |            | ENROLLEE   | 0%
+2       | 0          | CHEATERFLU |            | ENROLLEE   | 0%

@@ -1,0 +1,51 @@
+CRYPT.WAV
+
+sox CRYPT.wav CRYPT-mono.wav remix 1
+
+minimodem -S 4800 -M 2400 --stopbits=2.0 -a -f CRYPT-mono.wav 300 >> crypt.bin
+
+results in /crypt.wav/message.bin
+
+ASCII printable:
+
+DI S QZAH
+M 4? <> >?
+Z $; >@ =9
+45 ?H?
+
+--------
+
+09/2025 update from Trevor:
+
+ON A HILL
+N 42 56 32
+W 71 03 40
+3: 3,2
+
+--------
+
+IBM 5100 released 1975
+
+https://bitsavers.org/pdf/ibm/5100/SA21-9217-3_IBM_5100_BASIC_Reference_Manual_Jul1977.pdf
+
+The CHAIN statement performs the following sequence:
+Ends the program currently being executed
+Loads a new program
+Begins executing the new program
+The syntax of the CHAIN statement is as shown:
+CHAIN 'dev-address' ,arith-exp
+
+https://norbertkehrer.github.io/ibm_5110/emu5110.html
+
+
+----------
+
+another possible explanation, coming from Trevors:
+
+```
+As for the code in the crypt audio. The name "crypt" is a massive clue
+```
+
+https://en.wikipedia.org/wiki/Crypt_(Unix)
+
+we need to explore this

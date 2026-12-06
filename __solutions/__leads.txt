@@ -1,0 +1,85 @@
+Random leads, unsorted:
+
+--------------------
+
+hint from news: WHEN DOCUMENTS SHOW UP IT MATTERS *WHERE* THEY SHOW UP TO INDICATE WHETHER THEY HAVE CLUES EMBEDDED OR NOT
+
+--------------------
+
+BTL unix-4 computer:
+
+you can DIAL 611 and reach a remote host "BTL" - found in the phonebook p.3 under "if your telephone is out of order" 
+
+- found some deciphering stuff on it, archaic ASCII table, greek table, dictionary and something called tabs
+- maybe the tabs thing, which I can't interpret, is a code of kind?  -> investigete
+
+--------------------
+
+DR. $1 IS A VALUABLE MEMBER OF THE PROJECT:
+
+PFEIFFER
+ROBERT HYDE
+Paul Hoch
+JOHN GITTINGER
+Samuel Thompson
+Richard Wendt
+
+--------------------
+
+INFORMATION ABOUT $1 IS CLASSIFIED AND YOU DO NOT HAVE
+CLEARANCE. A SECURITY OFFICER HAS BEEN NOTIFIED OF YOUR QUERY:
+
+HAROLD BLAUER
+GEORGE WHITE
+FRANK OLSON
+ROBERT LASHBROOK
+SIDNEY GOTTLIEB
+HAROLD ABRAMSON
+
+
+--------------------
+
+Fabulated KUBLND docs
+
+NAME    X-KUBLND-#  DATE            FOLDER
+KBURG   LMBE-71     Dec  9, 1965    CLASSIFIED/OPS
+BRZ     SBA-33      Aug 20, 1966    CLASSIFIED/OPS
+WV-M    DTBE-139    Nov 15, 1966    CLASSIFIED/OPS
+VIET    DTBO-61     Feb 25, 1968    CLASSIFIED/OPS      only pdf with its code name constructed in weird way, extra letters are DT
+SCORP   PHBE-132    May 27, 1968    RST/BLEND-OPS
+WEEKS   ABE-133     Jun  7, 1968    RST/BLEND-OPS
+RFK     AICP-24     Jun 12, 1968    RST/BLEND-OPS       JFK relation?
+MINOT   PHBE-171    Oct 27, 1968    RST/BLEND-OPS
+
+
+71, 33, 139, 61, 132, 133, 24, 171
+
+X ROT #
+
+STIL
+LUT
+UKSV
+UKSF
+NFZC
+XYB
+CKER
+ASMP
+
+`LMBE-71
+SBA-33
+DTBE-139
+DTBO-61
+PHBE-132
+ABE-133
+AICP-24
+PHBE-171`.split("\n").map(o => o.split('-'));
+
+Tried:
+- all sorts of vigenere ([KU]BLND) + rot # on the individual items' X
+- sorted by date or #, joined Xs and then picked by #, got interesting "DEAMTBCE" result
+
+-------------------
+
+RST/MESSAGES/SITUATION-DIRE has 2 unique apostrophes ’:
+
+... We simply don’t know whether we are under attack by hostile foreign agencies, or whether we’

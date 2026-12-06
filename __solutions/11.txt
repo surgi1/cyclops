@@ -1,0 +1,21 @@
+11: done
+
+convert wav to extract channel 1
+sox ../audio/11_B4.wav ../audio/11_B4-mono.wav remix 1
+
+demodulate using minimodem
+minimodem -S 4800 -M 2400 --stopbits=2.0 -a -f ../audio/11_B4-mono.wav 600
+
+get bin file from recording, install simh
+
+pdp8
+load track11.bin
+run 0200
+is freaking chess from prehistoric era!! https://www.pdp8online.com/games/chess.shtml
+win chess match using http://www.chessnextmove.com/ or [PW, PB]
+get to "JADESHOTLARGO"
+RECOVER "JADE SHOT LARGO"
+-> 
+/RST/MESSAGES/ENIGMA
+/RST/BLEND-OPS/MINOT
+

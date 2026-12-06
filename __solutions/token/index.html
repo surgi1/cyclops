@@ -1,0 +1,1333 @@
+
+<html><head><meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1"/><script src="https://cdnjs.cloudflare.com/ajax/libs/tone/14.8.15/Tone.js"></script><script>let tokenData = {"tokenId":"453000005","hash":"0x5a0295ab86747539d66e75dc60164956c2f6f098fbecb3e216f452c76ba66c4b"}</script><style type="text/css">html {
+  height: 100%;
+}
+body {
+  min-height: 100%;
+  margin: 0;
+  padding: 0;
+}
+canvas {
+  padding: 0;
+  margin: auto;
+  display: block;
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 0;
+  right: 0;
+}</style></head><body><canvas></canvas><script>
+
+Object.defineProperty(Array.prototype, 'chunk', {
+  value: function(chunkSize) {
+    var R = [];
+    for (var i = 0; i < this.length; i += chunkSize)
+      R.push(this.slice(i, i + chunkSize));
+    return R;
+  }
+});
+
+let e = new class {
+    constructor() {
+        this.useA = !1;
+        let e = function(e) {
+            let t = parseInt(e.substr(0, 8), 16),
+                a = parseInt(e.substr(8, 8), 16),
+                n = parseInt(e.substr(16, 8), 16),
+                g = parseInt(e.substr(24, 8), 16);
+            return function() {
+                t |= 0, a |= 0, n |= 0, g |= 0;
+                let e = (t + a | 0) + g | 0;
+                return g = g + 1 | 0, t = a ^ a >>> 9, a = n + (n << 3) | 0, n = n << 21 | n >>> 11, n = n + e | 0, (e >>> 0) / 4294967296
+            }
+        };
+        this.prngA = new e(tokenData.hash.substr(2, 32)), this.prngB = new e(tokenData.hash.substr(34, 32));
+        for (let e = 0; e < 1e6; e += 2) this.prngA(), this.prngB()
+    }
+    random_dec() {
+        return this.useA = !this.useA, this.useA ? this.prngA() : this.prngB()
+    }
+    random_num(e, t) {
+        return e + (t - e) * this.random_dec()
+    }
+    random_int(e, t) {
+        return Math.floor(this.random_num(e, t + 1))
+    }
+    random_bool(e) {
+        return this.random_dec() < e
+    }
+    random_choice(e) {
+        return e[this.random_int(0, e.length - 1)]
+    }
+};
+const t = ["A", "B", "C", "D", "E", "F", "G"],
+    a = "ABCDEFGHIJKLMNOPQRSTUVWXYZ";
+let n, g = [],
+    o = 0,
+    f = [],
+    l = "ZX9KLfLHYSNCcDA3H,M(fLJ1J[/e:H5@O#,96KD=7e4P#CeUBWPaMTG=>2,@ff2K3O+eN6=Kd#0=FA*gNJJR,LOf:0,/c1-B0Bg`9,K=Y?f)2.fJ9>GPHAN;UeZ)9fR8]/?-GYZ0?(LTMfA)5P0g`,WBHWa02e0Pg@L^G;15:Qf)*/*X8GX,,@a7aOMN7aW=9gaXPZgHSLV4?fK.>_O//dH36gb`<].?GRA8OWgAdB`fc*<Q34aG^><YaIg4H_00Wc:44?d^,5da<>:;bN.T[b[_5d-:SQK`L03;-gZYE-0PgN=Rg:JHMgL8I4*gIIJ0,Gc2MR/eT2S3bc[:3*WQ?.C9g<8I4GG-HSWSe^*=X3`*6HG40G;0M.JY8/a4=<Sg^0NSI0fLJ2XLJ#WQLJ)__gIL#UG?f?aJMe@GPIU(aX=?#4H1@LG[74Y,gI*@-3F_#SK=OdWZc/dZK/cJ0K3b`=O:YgYM9=2gY1=KVgNCZ`-ed:8FVaTGZB3[WSdaB[Ve)GH0I.*GXJD/WSeQ,7X;b40P_`424=BSG,Z@MgM0S7Q0I`K,/dE@RC3b=a08c-g(XAJ[KCeN=2C4=gLZYN3[C/_,.5XM>Yd9,2QJg#:0CbJ,3H?c:;>Zb]fLM+/BKf.44_f?AJ5AIG?*TX7fIJ:6OG`bYF*Z,gZHAN,8ObQ?XK1gaO<K=_5K`.,=;/[O@@a41?g4L=-I?]YO)XJ@G.g#7K4cYGJIe.aKCb48+H?Z`+(gd_K7/c@9,Sga0H;DRMe>)YgME;1.`-7#0JB+gP9:L@fD6BG:8D>GFB4_+g4M0/X;bT;@NDG^L0/_Y=7(.=f#J*`XZ?`:VK(WZ9,WdJ0AD>2)d-@O[4_c=[FI,>YfC).f#JKGS-fGVL4Y<g>N#-LgHM-<XB_Y44AG]00P_Y,,@a.-?e+Z#AN/aT0AG#@N[*<G(8YN,S+b*0CI7XW=6OX41;-WHS-9?]gLZ+@Yd4DL827_][87dYR0OaP1=(WTLbU1Wf)H[3g1LQ#,3abQ4ECgQF<I7RSNf)GU1=D6fQMK`,HP7OTNZ]YPWaYR5CfD.4VDLg:UEDGC>3^aSe0K;D7f4,GH?YL<AG#Z-)Hd2f)(`V,;`,*4YTKSfME;3f],AgNXIMN1e4Q*2;c10Y89gT0NV40;d+)NfW1>WFG`125d*0#f)F?LgN,AUg2=]>gI,:)fQ*@JB:DLG8eARWRLW#Z1=Dd^Yf[1TX;a`:=K-gTM6[7PS-N7O=MV7HXHB7ORJ,7`M,Wb,Z_dA:H=_`PFbHc^Yd*`W1+(gT@M6)8M;f<9CeZ0UC0?_:,)I1-?e=:Yg0J;3g<PM7O1NG^0:*]X(O`Q*S:ECG9>5#GT99KLfa(PMGA?^L=)Gc:N[)7^8I]402+eN,G9ScGL9Dd>gLHRZgA*2@3CeOYF_c?a/ed<N>;b/Y09K,RgNdAgQ0I(SG2MgJMLW#L4Ce1021Wc`S9W[].+eD]O)Eb6fd]9`,Sad]F)eG^8B6)-4;b:.N1TL#fMf?<9g*+>25K=g(8;7#8NWc=3?)CG:V2-[KeTPUfLJ2g9?187gL,?L;dcbVS4_X4VAGd`M9R`SF8?d_8@dCafVf+3F8Gc4S6[bgT95<*UeD9*?-*GUR>ZGaW.C?]fN92`9GfB3<T:)gX9=:WSf[,LX7f<=3e4IYP6_[R[>I,=gI*;34KcI.4V[46Wde=2[4]WZ16)aNfXHN`YeJ*,YeZ0_Md),9gN<]0(9CWU01V)*g+)-1G?b?MUGb>2-Ecg^SM^7Q?LI/YfYI.GNJJT.07`N1<K/^]K,4[G>fUb,LOf:,2[dZ=P#<Wa?.A7K@LR3gZaC:GLY9W^MMcGQY0_]0TBI,=gII,=ZeG]42f8d2g7*>@1f]BOX3eJ0R-d;<f`J+=,8-,<g>T:-Gg1)XAe4J,X2aW^90A?g:V3:WKIG#SK4>CgN95G^@8_d`L=[gOJP:_^gBQDJVYAGQL:K=Y?eZ,2BU=WORPYQ^gN,:,E1]7HTUe3Tg9M#UV92gH@P9g#0=XWaVUZGXYFY=]g8JM0X8G#,8fK?^f0I2#JKc`+<Ed=gN;3`3-d,K*OeQ4Wf]d?^Gef:[MeMBNNg`^8,U]@GDJ1@3WC/X_3,:`g.99(WSe4J>6bS1g925GUS,N7[X0F)=Ie+-.gMf:,G?cQ0N2+2GJXM4aF3bQ;AHO`Y3HS[`?g3OK8VUGUY.EaL3e5@KRObL;40J>:f(HY-Gg6,9?6]WQS<Y7HS,KD]fIa@.O/*J*5g*35X^aTG4HZA*fD6@.?D*Ga1D_`,8I.7UL0QQYUg4bJ?1,MGXI1R*5OcN?;dC*-g1I?IF907R@Y9_g)=CLWWeN),>>/c:9?dZ?=CabPH)D=g8Id+Vf#J.JCf[+.365WPSMQAL2+d17H`GX3Rc/^=39WYP;?(Pg6d87Q08TP]M7f193=agQ0I`K::Wbd049G[O@0c<=gM->G<Y1,.8LWdVS-T[GT9=D*Ke2b`g5M2)O7c:0B1SW^L#YCG.ZC7PR<=YTRWd#<=;c/S4DOd_>dd``g@L[3f)(N`-daL.Ad-@LX3f;9C8a4G6Y+9@9e4J0Qe:)2)2eXWfPI+G[FPSX0P/c,9;+GHR=QG#Y5V*^gMD>@fJ:+4NS07`1MeY:7daR[g5*-/[eQ-PXc`^1SLSgOX:POg[I)ba0M?[NOABc^fN93JX@--G;<T*77deAQX3d,54?bA9P^[*SfME;,;eS,*[)/^][=RGa4>67P0H=gR@M7a`:R_d_82/dT-G(WTLHN7#XR@J44._#7J8L.-fRT<0XLAGXLVA_JgI)+(>F_[X?;+W^SMeOg891SA0WcA2;:g#ZB5*GJ@8_#SJeW^4:NV8+gAb_@,Z?c:[9.7[0XZaN-f;+^,ceD2OIATg;>0AGTf5DaR;f=aOKcQ2PO5gaV<I7R0K(TG:98JQTWe125f[3N9Kc>*9:b-6fN:)-O._^0R?`16=C`2MWKc**0K-@GN93)@=g+*0Af2+=g5HNg>95D*KeRZ^3eM@VYeePJUg32WQe;,]>W./?gB9PZgM(KJ.Wb**,ER7Q?<[=Sg0I*@gAJ)/L;f1;AHO#,PK/]IN0TZTYfA27X6_b:L_/]_XAG],Bg`2]-Gd1AF_cBY6_b>;4W7Y4;BMW^G,/]0<AE^->Gd^1S:R*gTHI:WVBOY4@2#a4[eAcNIN=GP9,HGPS-eQGU>U.-SCfCaF(90G<Y5?*3A?_*Q6N3gR4SdG7.aJg:V4Z[9eU@Hfb8[=?B_#WJ?dd2,DO^0;<9J+g4I2#gN)@5Me>3`PO`J?O;-gQ,9=MWfN8M4GHOX3Zgc.=CGfA`4Ugc,=4:b#EfUPPYfZ,92d5MG;1C^J-e5DVYeU@W,9/#Z4PVCgFC1*Wg(L^1[Gd1:/H?c0P<Sbg:V54G7+0R^9f[-867d@a8,OX*4M.@gZ@T#[L?bN+<DUX*9f9)YfF,K3gA)/ZfQL?0XGf1-P]eGaE=V*:3e:,L?4UWZ08-)/fEd#`VY87HR=Q?JfFT##XR#W`86+?g6DTb4GCb:0.I7dPJbHOGZ@9MaV)7^:VJ?^,M4;G]S1;G`>f)A_Ue1+;-eMDP*9)=OgBQ@IGGf8=4NDDG?-JL-Ud.,0,ccJ5AI27a1MR)G8eAT[UOc:<9HJ3@fFYK/gME>];d)3/MfJ-@81_]IXPRbZ(JO#`9G+*+Med:.?g5#>5eUDNG667PFT]A]Se-@WWfV-+8VUGK8NRD]?eZ)9-I?c:ZeS[gZY)KgL9*,G;0<-XX7da3F]C*g:W3T*1dDI/f`J*gU354G<Z3<9fb9P`-d5CN6;cJ3Ce.)YX3dJ<(Z;+gX:JR@gI*Q#CGfD,.`=Mg:H;B^M:7_YO(#``g1(`/>F_#S2[(W^0PHGHL#ZgP9-^)GE2:,4F*O#]S:[`SgMADGA1CcJ-g04OCe@=.6a*GYF>2?]f`J/0X3cJ,3fK3QCf#I*?g4`[1A/aP,0c=NL3a_YDKf,:-g4bJ?eLL=,;-=gZXMNG8XL3-G3/XY,P#c^=daM29KbXR4DC.Sg29,G)0;G^0Q4-JfK(N_ZSeI05/b4?CK`Z1;e9,=f)B+<ECaQ<=9WY:9?*7QSLI/_fNUDGMHJ4[UOedA0;bBMPZ9(@g9)RVXKbXRO9U[@f(HP/gMD<(;e2`[5g4:`gA*M5Gf[*87d*0L*fW`,*CaaMB?7b:@3f9,,LB7`1FPSPfV5+.NCf<;TUgd:3?bL?OIga:F0Wd`4AD.<F8?dVZ#T4+gBQBGC>P.,L=G],8BcdHMf)1TX;c/YP/`2aBJ0WX15I44VWdQ.4Wb/SP.DDG[FTY>9eM:]*OeL9N<a,SfV4`6YF^7a08WaL<85N@EGfAP<F7YL=9.7^L:PP1fNQDG6<9WS[=`T2gM(]5[._bW:@g[#>1Dd2g5HN:fTZB#0ZOdP8@cgOO>@TO(OcJ0WHEc@f#JK8>3cL9N^Z14fQHM(G-G#@8d>-GL8MD*KfY1TX;e*38,HW`05F*G(I,Y4GCc.,3H?aZ?;/]0:AA7R94<OOf5A@QO//^=JeT[G88I9,fZ:+41CbQ*5eDD*6]-G^@Z+G[0JKH4M3cQ:.0O^P1<SgYF=eaVUfY2-8]_aT,#>-GY1=D@fN:0TGe1-#C4_^097)7Q?.+7V8H9?G.J3>Z-fLJ<YJX,L-e4SN6;b:*B34cG?NTX*9BOX,8bKGaW-QAZ3e,O.?e5:#A)J=g(9-GQ-EcIg:XIL^8gbZ14?`100/d:,21WdZ>G5LGL:D#+UCb:119Z7R09.):AOc1*BHb,gWJPd5fa*0/fZUA6G-Gb`<AGX=3AWaT95(WH>H]*GZX;7IUHZgJA6R)G:8:SAg)JR`,3c/][g6*<+65WaN>U?L1g)*0X3eBaH=gaP8#>7PLUU_]gI,B43>ZW^R>V1Yg4H;3/e:3.6a*GJ8I;<g>fQ.JA;bXYPMeA(9;`(=5G`,*4N<JSfLI0@gI-[/B3f13GGf115d:*86Wc*,S8EX1g2<R5G?b.2<F7aZQ@VG#8RKI1fMdAJXIGc,Q9V@^fc(`g-1(S;L[7^]3)cg[@5=WK@0#WTLIXNLg@HI?O/f,2NKf>*4ER7Z8a9`_5;`#1RVAIGU>U.GRA8HAKg*,Y9JX)0g>SdgB8@Y,gAdBZ)I?dZ-+fD,Q@:3<g5))>Gg)..7dZ*2C3f=MN_eN0,]gX:<0W#0BPSL1>Gb=aGKcI<O;d@YWKdL+HDdK2g2=+410RgHSL[*0g69?MNS07K@L_#]39O]W,Q1.<f#I,40I7]@J#8cg9<V+g[JA/>8</bN>#?dY3HZ`gXI4<@UCcD1S3e.2NKd#1P1BgOXJ*]gNI)46f*Rb5FGb,0(>[.;fb8J`-dA)4gHL03fMD?*0;f=MSg6,/fId8`-g5bU2VWX39AI7H88=QZAObL*J.DG`10@JG[63Y+?e4SW87c*,9e@BL>TP]g9I2KWTSc``4Ud=gC=d8aKf))VX3eRY<VB7Q?-a_WgHN?gSI;9@9deBWQdDL;,dg#0K7dZ(4XK2G[E(NMUg)4UfMEB4gI)*J0X]7O@I-(G6RS^g:fPMg@fSI@=fC,]>Uga,/-LJ=?eK]_,Ug`L8bObL:QO],8[b*)4Wf;9R]eC2f^QB`/9JgJ@JSMWf1.>`EeK*-YCcJ84?eQ*4eF)HfV4##YD--G9<V.7Sg4:[Cf[]]9e2`]XW/[_,1Oc7?6MWOTNZ_Og1JLJ3+d4+JYa-gOI5B@=g)*,+e12;Yf<SK9M_a:,^<:@g5I-<1I2gaWMV*?5e<L2QK`Z20/bBaP[c=YP^XWV867aT;>?^L,^N3g:2C<(Ug5bN3d4DO,dgb0O>HWK1F)gOXNV)0f.TI/gM)2S;eM:WCe4L.fXNAg)?5<@g?5AM[>Wa4LAA)GN9`WRXNWYT,?4b^f4HN@-fJ/>AeR/#X3d:0SdE@Y:fW^:,?(WYS-N4GB9C^^8WbL.O8Z2gX:AWP0R)gQ?<Z`@/f2/LP0gd:,#>-GT0<+g8eAdg:dPJ77g)4U*dMGa9-5+Vff^2#-ee<2BTP]g:H=95gLH=GZJS4*gAI4<TKb<0T=a*gZW1JVg9*3P3CfA]0]eGR82U7P0:H?Pg4IN`g6:0IGI?c,NZL<=g9H;G[EA3Af`IPZf*RZ,fM)2#3?e.,5g2`WBOb1*C89gZ@9O`T=?.7`Ld9GQSM[4Yf^T@IfaM*`Yg*+*@;`4,2UG`@<CfA3OAg#L,#<BZOe1)(:6?YL8](Kg<H#d+UA?`YZG/c@//fD*J,UGaGM`)S4+bN;S8J7UX4Rd[g<]9/fN:aUg3--\x3e-1NG`0B63G;<U.492G#`;=-cGZg1D+>@G`:@RMW#@RE*0fT1Q`/Cf144Wc/MRYD7`8#:_G[4U:WTS`N;RH8WJ@M:4,:?dd1AHJ3@fE`9-Od;1N?L?YZ9<7]4@A@^33eXLX7fC*,9GdZ0P.Y*RgLN>g;=CLWWg13*?7bRY<Eag]TBF,gJIb<>9eR*2Ye8J*5Of=]COdN>Sed=.(0OdNJ#Ta-f*U;5[7dZ;5d;,]QeTI-YI,-gH:C2>fZ9BgZC3I,0Of>?G8N,Sf*VA`VKb=S/=7d[,Pa,1gG,=/1eSZ[Mf]D#9KaN?+:7dP@@g#]?>#WS0JO#LP`;G[0daDHUKf*<<`GX3ZC7b,?<=T2fF`I/0Y?XY[(g#L0).7Q8:R]WgL#BIGfUB.QCfA`<E/Y4<0W#*RbN7P10)DYg>T#JEd;*UX;`N)<F7]JS;bRYYg5Z[4ZUIgE1-4GZA(P@-eK,.[@?_:?;/[W>`>4,f`=1V/fI-#XWb:0C3b*0<_4CG)JC7K9.P?]f]f?UfYd<)ZY87`84]#gC>PN1f+*/0Ng`10Ge3,;D7fCMY8a0G74XJ^@=Wc4<8411Kg4Z]35>8G9>5.G[4UD[SCdN?:_`N0Rc6-GRBS<,fF,>H?+cL0Ie3]N2fZWaK,I)gA>QN,L=GbIZ?/c44Cc:*--7]aZ_b4>7:#W[LJPP4TSb:,/H=AG[F2MO1+fAY1KdL+TWf,*=HZ2gTXM.J@EGa,9@_X=3@,WQL=HOgWK1NgCJ4cJ0*?#`99(W^L8W]4@AGb4/5+WWJPZX=T+dBMGKf=a6^DDGWJ52*g4:LPU3)GVAE1=YSeU@YXAI=g)HEJLfK,(T>+dZ0Qe#JMXceMa.=`GaN0Y_4Sd+-;QJg^]R(6D-=d-DL1A/c`Z.D[:Mddbag5I)3GGf1.4Wb1-EH9*Ug0I*gA1)N;=L/#Z0?.3>YeI**C4_]N=)5J2Og5`U0fWX=Z5Y*13e6,?Xcf,933`^,SH?]:,^HWHS,I/]g5)2<fTJ.g:8I96gO*1`;f[Z`f*9>Tg4JB*4KbA0,?bX[;;*SG;1)<41e#JTfMDB4OC`-aNXOX=R[bBS<Yg`@//dN>5dA/UQHg^]3HSbg;0I_+9?ad2IfDJ[X:;RG:V3T>8BOd,*CcA:B3/#L.@WdPJI]Og88H2@fV,:*?FZWa8:J)GU<U<@gM,B0XJWX=ZG+CZg1M#UXXSG]FeZANg4M[-T8W_45,;gOVRE._(1/^4S9Rg_Y>DWOJ:,OOg@HI>Gd;1]81IH^g7(_:gNDALTI7#L@0PIG<Z0ZafV2P6,;*g^0X_#L59]LG7-ZL-UeE<86f;4g<0HK;5g3`Vf])2S;f9,,+g62MYe1(>7g2*283d*;Ad4AJ7H?#:8?(W[0U?^:N0W`P0fN7`9.J40;eN,(fJQBIgMDAQf2>:@fQ-K/.Kb:.-BE`GU01MgBHBK[fAMK`-eAT8gNb0/Kg)287de#2EGb/Y0;b?YPZAWN-F+?g7JJT@5Cc*ANfB/G6dZKWgB9(GZC1KU9g1T#ANRWTG.F7HS,N7Q08TWa8J64?)9/aLVe]gUAD9Z4Qe2bL1DJ]g9>5dGOI1/>0OeQ*Ie4Q;QdBd[2*9QGSI;B/f#J,0:f_dNRg/]4;>N3g(9)9+gALbV,Kb4*CG0c@f)AC(MF`?g[1CcgXZaJg)0ZSG(8J,GN9+9@fD#`3DX]7Q?.AQYYfDM29IeT^f)B__G?dJ)4fB/GC0Q>G:V3:G.8MD6gND?gY0Q^aOeI,]gM,:0?AG^`K6g_,[6?]=R0]J-=e5BN:Of;05:c*UgA*+`CGc*;5fZ->2V2g`LF^*?UfA*2P#HgU1(YC0f^U95fN93PUIB[g[1)4*-e4IO82dL7Se@=KX0I8G7>B9.8Oda44Wa`:T=D=gZg1*GL95G^08U7WJM81?gI,P6XGcI:N1_dL5,4b^f*T@gD9e.S43f=Y2Hg#0KB#J,Ud-@_YA*Ga4I::GBJC,GRN](aLWf*.RH?dNY)-WPS<#_gC?1:a43bJ1:3*W]<H_b@VK)3GC09GRLX_b,.C`.9E8Od_80d<G.J54>fV3-4O0Wd0J9VBg?BD-Lf*Q@JCe5=#+g13/?N7]4:IXc^=d,J*3eY..g@J*)g)--GS>3X7ff2QJKJZWVL@__YTPdc^fLI/PYfTdW-N7dSRAW],G=.*G[4:NL8OdZ?5eRZ#Cd4DO82/^L8?.7J@=U*45;c,;TE_X0//(cgZac9@9daL8;M`4g<H]8gX8DB*Wd;*<9KcA.;H?aL8PbgPSM(:GLZBG^SNIWQ?<g_08AT[GEHJ-Qf#LN`gBU:*[I?dHJa7#]G9R_g.9,YASe[3QC4eWZ9.7dTPBHPGT8M8WL?eN;,XDWN8VOaT1ASgUSLfAYg@JB<JKeT,9K-gY@9.A^[d(4U--BgOWHY]g,8:R@Wd[,,9KeJ,R-eGI3N;Q_4._X3S4Z_gO0SgT14YAQ?e<INfS*HG[JA4+UD3gaN>E/4QeQ)VQfY*8;@?c`J[/dNK7+BN/g2*=-I(g^LHN3,);c*101G#@0[(W^?-cDXfMe;UfMbb5G?a^0E:CgP-(9Z42W`,9JHOa,P(VD^f(K:S;g*)*Ldg#L8?da;18C*gD9S7^9-OX0,]R_^fS(;G::U2*g?5AWNI_]4;<>+3gN8Y`-d.1.gBQ?*.K`^8,U_#4=?(WTFVS?])9?#Z086GWH4]aL>Wcc*,EZ,g91=<?fMJ*6OGbA+E;)[G;2)Kg.1IM`g>U+3fR9ATf<L#Ug--@`-f^)Jf`I*T[*_b][(gbM1*4a4[g*-;,g5TGG@8KVgNe@I?,*gSF^*/G7-64*fV1AN[I?c=2W+CgXHL)*gLJ*JXKc?M/:_#,:Cc/MYH=WP@HWY01(_[WS5W`@,A7#Z3/(J3GNWY,/,8LGTJ4ZgC=CLQgI)NJB9BgINQ81?g0K_<Ye+dINVUGWR=gc,0R]9G6FISg:XKb?L?f;0,MeGZ@NW[]W(g^7K?c`+4DB7#Y5V4YgM^;4g1-[/Ee#NUX3fAYN:[*UfFRKVUe;,=fFJY>>F_a,*CbA,60<7aO<I30Sf#L=QCe?aWKbRaB?b,@H=Z,g:I0Mg[9@MWg::2IG<W^LHAGYSZaL[:Me0Q.?dd@UL6gb0R<SgZX9/#03I]LgM0TGQL9>?]f5FB`gBQCJF+b/aGGbL;<ZDJg7>BGaOLV)G6DPdG[+58g)>3^(LL/#Z1=BgZ@XY<gZ*QNgNXL.SXOfCMNA7dSZ],WO[>E0PgIH;3f)B_=fdVBG)1A(g6>1/+f]L?UgNB-(gL,ANfT=>`1e-D]QfA3W-)M-Y=fZ3J@>_c=3+7]W=(gX,,Q.7[A8;7V@NOc4H1@QG>907PR<=[LIe4PUf.6B`EfI.2(VaTG+55=W0;d>,9@93Hf^V?_G?f>,8=g[WK8J`gZI-KGDJJ4:MKcA*2ec*gBHL2G6Rdd+T(:7aVH<1,?d*#.Pcf,*4DO_YPRZc^gK-#@Ed*#86gb/MX_5B6g.1:,E1]7UG<9QYYg)1TfMJ*-Gg1J[;6?c=2E(P:fc)2g8:8ZWfUe:5,ZaG[M19?gA1)N,fMD?=G>ZWP9,HA0LSfCP5:W#]R0_]0NRcgWJPZd,/d*dW)e:0]+g4dWfZ:.GTeCK7SdeQXCeC*<BeIGVLUega18Q?^g4JB`-dED]X3bN?<]Cg]218-_5Kd4<)f#L=,^?^P0ALcG@Y2G^G,M*0fb8]/KdaTM,_ad0-d;,09eI,6+O*Mg[73[WS@/dN3AW]0S/f1:<Gf;9BMcg]FeZALSfXM19Kf@9NA7_:,])g[XM7X0/-/^L/AWdPO(cWQ?N2?HMeK]V;g61<*e`gQL8R)GX;1D*f^:,0Yg2,.6TeWQLf+?g)<UR^9?bN1RUeM37f92(f.2=(MDAGa01Z4GT99([KKf4>7e)1T@T/X=Rfg],VK(WP9,TW^SLI3*gNb)*JUGc=JdHc^Yd:,86WbN*,NAa(9;f=YOI__08a(ZGG-9M`@P/d[R8MLGA33GQ?L^GM09N/g:f5(WUf<S=g5(R`Eff0WB>/c7R1J`SfPM?0YfA1Q,6)WWJRCO0;eLJ]:1I8GZc3[QgNaAZfA,>P3Cb=]VW4GOKEV)GO1:G]I-57R81=QZAOa[T4TA,MfB8YJGg4:[0eg#0,^?#@,]KY>gJ<S41e:1TfIJ*)70ZWa8J64?g4I2JC12g^R>637UKf@AB3*WaW.C7a849Z4QeY1*6fQWQ9.N7[08;)L=fQM*3eY4UgLJS3Ye=BJ5g4`[BV7aL<Cc`PI9_X=>a7Y:,0a7J01=]_5Kda0-3dQ-@3*WQ8:V)GNZI:WI2Od,[8>7`94Z::;eDB[(f`,gXIIKSJW`2aF0HWJ01LI4Uf.,]g5-.`;g2`V?LXWV81_],0K(W#92Y=gO157P0Ic*:;7b2SR`GX([9S[g.Y)SgXJ3;G90UGQF>f7UM.W[`=(f@8fFRM>M0:gZ@9/d_8PKgZ9,V)GUAa(aO0*dLff;9GX8D#6fRQD/fVF:GLJbL@gNB):gN)>@g),>P3CfCP,]bH1f1*/*YeCb.?g,L]X3bA0SI?#=2fCga,60DYIe1..f]d?0-1NGR08N1,/3c@MB?`-MOg4#2BSeJ7E8Ec@fId:`g0H;4NF_bMR<;`SfYdC5?g1*-X3d#<TYGYL@C`-]HU7c09;)L1?da^*68N-g,I5O[XSc`99H8WPM.Eg^LAU)GU1QMg(TUH:V5ELg[DSdG?.MTGZZb>g:e@gHRUa7[@H9_,f]dB4fT4]5FGeQ*=Ag^4,AO#Z9(bgZ08S1,;/b2MAH?dL@PdGHX99`g:U,+[45G^,,])CgLI:B>gHIM?fF^).FGf114#I7SF6/[]N0bgU19.*G88JN,8O`N?<=D=gDHC<5Eg)-29HHgaX8PMWg5JBg;0@b,fDc+/1I5D1gLMYG?*8MJ0S22GZV3:a)f9*.fQ*@`,:UGON@[AK)9?#T<+f?YSKeJ0SeLL.4V7^]R`T`g8f09@=e*)?,d/^7J`>-G.J=.WSf>)R6VT7QL4[GKAE3GSG.V/G<84.Sg?*Q#JHXCGZ9)2+V)7d_><>G`A8Zg#LI]3GU>QB,LOda1Sg2`U3NgdS3)Sbg9I07Q?.ETL/fT2PQe:-LYfA)=Qf^,<E6gc=2D=L1fMD>`1eKdYfQ+--fFUc4fDZM7Gd-BNfO(Y`-@##G91DbaKfDJ<BfW`@4QSbg[5*NWfIb[GLXI,>Ked+.3AI>g;1=<@gBQ:GE1*QaKdR)58Gc.,4#TCGM2@JWUeUBN7eK)=*Of:74TGbOZgc`.NHZ2g+/5AGT9<YAWfLM2Tgc`QJ0:2gG-2H:VSc*3P#UWS1EV7Q0NQ?gZZT]SfDBa`fJ9BIg690>TKf13R=`WR@MO#Z,^HWQ02`TG90=Ga)M`7TG-/b4JJHJG(XAL[99Gd_K?(Q.Oe9*,-I?#Z.F?c:,1DcGZ:<dG.X;</gBU>VDKfCYGGcL9R-eGK@PHGH11V3,1CbXNBJEga8J`NPgA,:@fN9P`-g.*0f*QC1Gg1).5e2]L1A/[O9(97aO.BdHg-HRJXSeJ5CI5WR1(1?]gL-;1f5I,G@Y5GaNVGaP89XIG819WaV>AW^FVO#,0g(WZ@5;G[X9>ANU:g#P1?dN,5eK2[TgcJ0WHEgOF1>/G>fR2@WfT*2Te7^L.AOX,:bN.:QeI,Q-N7dSJ?/#Z0?-`^=ff0M>V2gTSLY_7Ie1)YD7`(AGeDB.PB:G^G,.)G[HKaG:eCN1gI*S3Yd.,=2ge?WDNAMGC1*4AXSbA3O:2+)UfLL=+f14*2W`40.3*7[M8_[O8RI.<gAABPfRV;3fO,M41e-B`X3d^*CK,8)Ig00Yg>EA#fPJ2`-f#IY8>_Y41>L<GX:JR@We0QU9I/]=JH*ZK?eUBHg5M/JJUGX=R1IB^fK-#:ff#=<Mf92-X3f8ASB?X0JcbL>=;-g^8HPO:f)*1#fF3--fXHJ0Ye2`]BfUMG;0I,*7f;*Wf=*MG<HD+gE0L-gG.aKM@TWb^N1G#SS9W]LVAGaL=4:7a4>F7OTR)a^Zf5gaL1;7ZL8Y<gE0@]WfHJ=-O@?X40bN7HS-9Ga5=e)45eY)VX3cQ*5e2`W(gc`#<+7dSR#Wc4-)WYT,bO^]>6RGK@8S4]g7-)VKe-DJ?daBHQH]WUS.09g;0I]aJWeRa3Kc.05fDL-QJga:@@RGZ@X[7a,63DXf]aAJ[I?aLG>LG^0Q7^=Z1GaZ0QVBg:9*J^L?dZ?GHK2GN9+7^0IM7II2F37Mf[*9962gQS<PN7Ue4TWf^T:@IHG^=?9PJ3G.g`@;<;<G7?1NG@g3^^M:7c7K<>4,g;([3NCfAMAKf4:)f<S=MeZ)9Z=g#T<RC`g7*0<@g4:B`,XXCG[,T,g=I37T0J/dLB+(WR8@;SGZH]??gG.:,G?f1,<GdY1R1Wd_R2bGV@1W",
+    r = "H8MR*-eJ1;DVT7[0HHGONI9G[0gd4,5f.)(fG-c41g2+=YDUTGRA<2WSfLN.4Y*GR94YN0;", // used for first part of bottom word
+    s = "S.WX(3d*#.YeLM[fYK+GZY_dP@@g]TVMWb40C`,,fUeC`Yd(2UFg`-aN]b*gA1D^W8?c.>SIdGa@bV/YgM++/0J]7SAE3?P3fK*.Be)GH)=c<g(*S^QL=GX(ReRCVSd(2WBNfD0Sd(2WBM1H]f(-?U:L(LG(*S^QT(OX(ReRC>,HOX(ReR<(BU?X(ReR@HPK`-aN]7X3[5RA-?";
+        // ^ used for second part of bottom word
+
+/*
+s
+(31)['VRV', 'AAF', 'ALIGY', 'MSLT', 'MMMG', 'ZMO', 'ZIMGH', 'LMXJN', 'UMEG', 'AIE', 'LPVXYY', 'AAVNPP', 'ALZTNPIF', 'MSLTNPIF', 'MMWVYPR', 'ZMOVYPR', 'ZIMGHEIWU', 'LMXJNPIF', 'UMEGNPIF', 'AAVPNJ', 'AAVPNJSFL', 'AAVPNJXOV', 'AAVPNJXZYIV', 'AAVPNJJGBV', 'AAVPNJJACI', 'AAVPNJWAE', 'AAVPNJWWCIE', 'AAVPNJIANLK', 'AAVPNJRAUI', 'ALZTNJ', 'ALZTNJSFLB']
+
+r
+(12)['QEEWUCC', 'MISTOLVQ', 'TEIEB', 'HTIKF', 'TEP', 'QYEG', 'QYCA', 'HYXWME', 'ZIGVYXFWY', 'VGKQVPV', 'USMGGMIJ', 'KITGGMIJB']
+*/
+
+// fullText's part common for all the tokens QYEGALZTNPIF
+
+/*
+let's analyze tokenid = 224, low m-length, m-length below length of longest word (just 4 such tokens)
+
+TEIEBVRV
+
+ZYEFCLP
+TMJV
+JSDDUE
+HHMGHEYJVYJ
+ZEXC
+LQSCLCEKZIU
+ZLRNFZA
+SEEG
+*/
+
+/*
+let's also analyze this dou of tokenIds (0, 255), since they share one of the words
+
+0:
+QYCAAAVPNJ
+
+ZMCGHE
+JEDDLTG
+NYZFYASKA
+JEITCZR
+VFAGWE
+IEITUNYVH
+JSRUN
+NVVPUOMWY
+
+255:
+HTIKFVRV
+
+KIGCOW
+ZIGVOX
+XYZEEPV
+YSEKH
+TCJVCN
+ZXVCXJ
+OMCN
+ZMCGHE
+
+*/
+
+/*
+HERCULES is used as vigenere key that ciphers everything :tada:
+
+TEDOIEL
+MAMMOTH
+
+NEMGF
+GAVEL
+
+TMEG
+MINE
+
+HFIWJE
+ABRUPT
+
+KMGWM
+DIPUS
+
+LHXG
+EDGE
+
+AVFLUY
+TROJAN
+
+CIIFUYX
+VERDANT
+
+453000005
+MAMMOTH GAVEL MINE ABRUPT DIPUS EDGE TROJAN VERDANT
+
+*/
+
+/*
+possibly we could also analyze tokens with longest word used (12 characters) - 2 of them there are:
+
+44:
+ZIGVYXFWYAAF
+
+JVRDVJ
+KITGCEJMS
+AEDCFP
+ZYIRLTWW
+JVVGE
+AVRENZV
+IPFQGTRYKECG
+YIWNYNXGY
+
+215
+MISTOLVQAAVPNJ
+HYKQHZQQ
+HVKKWSSCL
+SMEI
+ZXIKEP
+SIRFYC
+WWPEBZTSALZE
+PSNC
+YEDTIO
+*/
+
+//l.split('').map(v => ((v == '#' ? 92 : v.charCodeAt(0))-40).toString(2).padStart(6,"0")).join('').match(/.{1,5}/g).map(v => String.fromCharCode(Number('0b'+v)+65)).join('').split('`')
+
+/*
+for (let i = 0; i < 256; i++) {
+    let w = getWords(i), m = getM(i);
+    if (Math.max( ...w.map(v => v.length) ) > m.length) console.log(i, w, m);
+}
+*/
+
+/*function i(e, a) {
+    //console.log('i called', e, a);
+    const getA = () => {
+        let t = 5,
+            n = [],
+            g = 0,
+            o = 0,
+            f = 0;
+        for (const l of e) {
+            let b = ("#" == l ? 92 : l.charCodeAt(0)) - 40; // replace #'s code for backslash's
+            g = (g << 6) + b;
+            o += 6;
+            //console.log('letter', l, o, b);
+            for (o; o >= t; o -= t) { // o cycles from 5 to 10
+                //console.log(o, t, g, n);
+                let c = g >> o;
+                g -= (g >> o) << o;
+                if (f == a) {
+                    if (31 == c) return n;
+                    n.push(c)
+                } else {
+                    if (31 == c) f++;
+                }
+            }
+        }
+        return n
+    }
+    
+    let arr = getA();
+
+    console.log(String.fromCharCode(...arr.map((e => 65 + e))));
+    return String.fromCharCode(...arr.map((e => 65 + e)))
+}
+*/
+
+function i(e, t) {
+    let a = function(e, t, a) {
+        let n = [],
+            g = 0,
+            o = 0,
+            f = 0;
+        for (const l of e)
+            for (b = ("#" == l ? 92 : l.charCodeAt(0)) - 40, g = (g << 6) + b, o += 6; o >= t;)
+                if (o -= t, c = g >> o, g -= c << o, f == a) {
+                    if (31 == c) return n;
+                    n.push(c)
+                } else 31 == c && ++f;
+        return n
+    }(e, 5, t);
+    return String.fromCharCode(...a.map((e => 65 + e)))
+}
+
+/*function d(e, t) {
+    return i(r, e - 1) + function(e) {
+        return i(s, e - 1)
+    }(t)
+}*/
+
+const d = (e, t) => i(r, e - 1) + i(s, t - 1)
+
+
+const getWords = tokenId => {
+    let res = [];
+    for (j = 0; j < 8; ++j) res.push(i(l, (8 * tokenId + j) % 2047));
+    return res;
+}
+
+const getM = tokenId => {
+    const e = new Date("1969-07-20");
+    e.setDate(e.getDate() + tokenId);
+    const a = e.getDate(),
+        n = e.getMonth() + 1;
+    return d(n, a)
+}
+
+const getAllWords = () => {
+    let res = [];
+    for (let i = 0; i < 256; i++) res.push(getWords(i));
+    return res;
+}
+
+const getAllMs = () => {
+    let res = [];
+    for (let i = 0; i < 256; i++) res.push(getM(i));
+    return res;
+}
+
+const solve = tokenId => {
+    let res = [], key = 'HERCULES'.split('').map(v => v.charCodeAt(0) - 65);
+    for (j = 0; j < 8; j++) res.push(i(l, (8 * (tokenId % 1e3) + j) % 2047));
+    return res.map(v => v.split('').map((e, i) => String.fromCharCode(((e.charCodeAt(0) - 65 - key[i % key.length] + 26) % 26) + 65)).join('')).join(' ')
+}
+
+let h, G = [];
+
+function M() {
+    const e = new Date("1969-07-20");
+    let t = tokenData.tokenId % 1e3; // t = 5
+    e.setDate(e.getDate() + t);
+    const a = e.getDate(),
+        n = e.getMonth() + 1;
+
+    return d(n, a)
+}
+let P, I = [],
+    T = 100,
+    W = 100;
+let L = 1,
+    J = !1;
+
+function S(e, t, a, n, g) {
+    t *= L;
+    for (let o = 0; o < a; o++) {
+        const f = Math.PI / (a / 2) * o;
+        let l = n + t * Math.cos(f),
+            c = g + t * Math.sin(f);
+        e.beginPath(), e.moveTo(n, g), e.lineTo(l, c), e.stroke()
+    }
+}
+
+function N(e, t, a, n, g) {
+    t *= L;
+    for (let o = 0; o < a; o++) e.beginPath(), e.arc(n, g, t * ((o + 1) / a), 0, 2 * Math.PI), e.stroke()
+}
+
+function A(e, t, a, n, g) {
+    t *= L;
+    for (let o = 0; o < a; o++) {
+        let f = o % 6;
+        e.beginPath(), e.arc(n, g, t * ((o + 1) / a), 2 * Math.PI * (1 / f), 2 * Math.PI * (1 / f) + Math.PI * (1 / f)), e.stroke()
+    }
+}
+let Y = 0;
+
+function Z(e, t, a, n, g) {
+    t *= L, a *= L, e.save(), e.translate(n, g), e.rotate(Math.PI / 4);
+    for (let n = 0; n < 4; n++) {
+        let g = 1,
+            o = 1;
+        switch (n) {
+            case 0:
+                g = -1;
+                break;
+            case 1:
+                o = -1;
+                break;
+            case 2:
+                g = -1, o = -1
+        }
+        let f = a * g,
+            l = a * o;
+        e.beginPath(), e.arc(f, l, t, 0, 2 * Math.PI), n == Y ? e.fill() : e.stroke()
+    }
+    e.restore(), Y++
+}
+
+function X(e, t, a) {
+    const n = 30 * P * L;
+    e.beginPath(), e.arc(t, a, n, 0, 2 * Math.PI), e.stroke(), e.beginPath(), e.moveTo(t + n, a), e.lineTo(t - n, a), e.stroke()
+}
+
+function O(e, t, a) {
+    const n = 30 * P * L;
+    e.beginPath(), e.arc(t, a, n, 0, 2 * Math.PI), e.stroke(), e.beginPath(), e.arc(t, a, n / 10, 0, 2 * Math.PI), e.stroke()
+}
+
+function H(e, t, a) {
+    const n = 30 * P * L,
+        g = Math.PI / 2.5;
+    let o = t + n * Math.cos(g),
+        f = a - n * Math.sin(g);
+    e.beginPath(), e.moveTo(t, a), e.lineTo(o, f), e.lineTo(t - (o - t), f), e.closePath(), e.stroke(), e.moveTo(t, f), e.lineTo(t, f + (f - a)), e.stroke(), e.beginPath(), e.arc(t, f + (f - a), .8 * (o - t), 0, 2 * Math.PI), e.stroke()
+}
+
+function K(e, t, a) {
+    const n = 10 * P * L;
+    e.beginPath(), e.moveTo(t + n, a - n), e.lineTo(t + n, a + n), e.lineTo(t - n, a + n), e.lineTo(t - n, a - n), e.closePath(), e.stroke(), e.moveTo(t, a - n), e.lineTo(t, a - 3.5 * n), e.stroke(), e.moveTo(t, a - 3 * n), e.lineTo(t + 2 * n, a - 3 * n), e.lineTo(t + 2 * n, a - 6 * n), e.stroke(), e.beginPath(), e.moveTo(t, a - 3 * n), e.lineTo(t - 2 * n, a - 3 * n), e.lineTo(t - 2 * n, a - 6 * n), e.stroke()
+}
+
+function C(e, t, a) {
+    const n = 30 * P * L;
+    e.beginPath(), e.arc(t, a, n, Math.PI / 2, 1.5 * Math.PI), e.stroke(), e.beginPath(), e.arc(t, a, n / 10, 0, 2 * Math.PI), e.fill()
+}
+
+function B(e, t, a) {
+    const n = 30 * P * L,
+        g = Math.PI / 3;
+    let o = t + n / 2 * Math.cos(g),
+        f = a + n / 2 * Math.sin(g);
+    e.beginPath(), e.moveTo(t, a), e.lineTo(o, f), e.lineTo(t - (o - t), f), e.closePath(), e.stroke(), e.moveTo(t, f), e.lineTo(t, f + n), e.stroke(), e.beginPath(), e.arc(t, f + n, n / 3, 0, 2 * Math.PI), e.stroke()
+}
+
+function _(e, t, a) {
+    const n = 10 * P * L;
+    e.beginPath(), e.arc(t, a, n, 0, 2 * Math.PI), e.stroke(), e.beginPath(), e.arc(t, a, n / 5, 0, 2 * Math.PI), e.stroke(), e.beginPath(), e.arc(t, a - 2.5 * n, 1.5 * n, Math.PI / 2, 1.5 * Math.PI), e.stroke()
+}
+
+function R(e, t, a) {
+    const n = 10 * P * L;
+    e.beginPath(), e.arc(t, a, n, 0, 2 * Math.PI), e.stroke(), e.beginPath(), e.moveTo(t, a + 2.5 * n), e.lineTo(t, a - 2.5 * n), e.stroke(), e.beginPath(), e.moveTo(t + 2.5 * n, a), e.lineTo(t - 2.5 * n, a), e.stroke();
+    const g = Math.PI / 3;
+    let o = 0 + n * Math.cos(g),
+        f = 0 + n * Math.sin(g);
+    e.save(), e.translate(t, a);
+    for (let t = 0; t < 4; t++) e.translate(0 - 2.5 * n, 0), e.beginPath(), e.moveTo(0 - n, 0), e.lineTo(o, f), e.lineTo(o, 0 - f), e.closePath(), e.stroke(), e.translate(0 + 2.5 * n, 0), e.rotate(Math.PI / 2);
+    e.restore()
+}
+
+function Q(e, t, a) {
+    const n = 30 * P * L,
+        g = Math.PI / 2.5;
+    let o = t + n * Math.cos(g),
+        f = a - n * Math.sin(g);
+    e.beginPath(), e.moveTo(t, a), e.lineTo(o, f), e.lineTo(t - (o - t), f), e.closePath(), e.stroke(), e.moveTo(t, f - (f - a) / 2), e.lineTo(t, f + 1.5 * (f - a)), e.stroke(), e.beginPath(), e.arc(t, f + 1.3 * (f - a), 1.5 * (o - t), 0, Math.PI), e.stroke()
+}
+
+function U(e, t, a) {
+    const n = 50 * P * L,
+        g = Math.PI / 2.5;
+    let o = t + n * Math.cos(g),
+        f = a - n * Math.sin(g),
+        l = t + .6 * n * Math.cos(g),
+        c = a - .6 * n * Math.sin(g);
+    e.beginPath(), e.moveTo(t, a), e.lineTo(o, f), e.lineTo(t - (o - t), f), e.closePath(), e.stroke(), e.moveTo(l, c), e.lineTo(l - 2 * (l - t), c), e.stroke()
+}
+
+function u(e, t, a) {
+    const n = 50 * P * L,
+        g = Math.PI / 2.5;
+    let o = t + n * Math.cos(g),
+        f = a + n * Math.sin(g),
+        l = t + .6 * n * Math.cos(g),
+        c = a + .6 * n * Math.sin(g);
+    e.beginPath(), e.moveTo(t, a), e.lineTo(o, f), e.lineTo(t - (o - t), f), e.closePath(), e.stroke(), e.moveTo(l, c), e.lineTo(l - 2 * (l - t), c), e.stroke()
+}
+
+function D(e, t, a) {
+    const n = 15 * P * L;
+    e.beginPath(), e.arc(t, a + .7 * n, n, 0, 2 * Math.PI), e.stroke(), e.beginPath(), e.arc(t, a - .7 * n, n, 0, 2 * Math.PI), e.stroke()
+}
+
+function k(e, t, a) {
+    let n = 20 * P;
+    n *= L;
+    let g = 1;
+    for (let o = 0; o < 8; o++) {
+        const f = Math.PI / 4 * o;
+        g = o % 2 == 0 ? 1.5 : 1;
+        let l = t + n * g * Math.cos(f),
+            c = a + n * g * Math.sin(f);
+        e.beginPath(), e.moveTo(t, a), e.lineTo(l, c), e.stroke()
+    }
+}
+
+function m(e, t, a) {
+    const n = 15 * P * L;
+    e.beginPath(), e.arc(t, a, n, 0, 2 * Math.PI), e.stroke(), e.beginPath(), e.moveTo(t, a), e.lineTo(t, a - 2.5 * n), e.stroke(), e.beginPath(), e.moveTo(t + n / 2, a - 2.5 * n), e.lineTo(t - n / 2, a - 2.5 * n), e.stroke(), e.beginPath(), e.moveTo(t + n, a - 2 * n), e.lineTo(t - n, a - 2 * n), e.stroke(), e.beginPath(), e.moveTo(t + n / 2, a - 1.5 * n), e.lineTo(t - n / 2, a - 1.5 * n), e.stroke()
+}
+
+function V(e, t, a) {
+    const n = 30 * P * L,
+        g = Math.PI / 3;
+    let o = t + n / 2 * Math.cos(g),
+        f = a + n / 2 * Math.sin(g);
+    e.beginPath(), e.moveTo(t, a), e.lineTo(o, f), e.lineTo(t - (o - t), f), e.closePath(), e.stroke(), e.moveTo(t, f), e.lineTo(t, f + n), e.stroke(), e.beginPath(), e.moveTo(t + n / 2, f + n - n / 2), e.lineTo(t + n / 2, f + n + n / 2), e.lineTo(t - n / 2, f + n + n / 2), e.lineTo(t - n / 2, f + n - n / 2), e.closePath(), e.stroke()
+}
+
+function p(e, t, a) {
+    const n = 30 * P * L;
+    e.beginPath(), e.moveTo(t + n, a), e.lineTo(t, a + n), e.lineTo(t - n, a), e.lineTo(t, a - n), e.closePath(), e.stroke(), e.beginPath(), e.arc(t, a, n / 10, 0, 2 * Math.PI), e.stroke()
+}
+
+function F(e, t, a) {
+    const n = 50 * P * L,
+        g = .45 * Math.PI;
+    let o = t + n * Math.cos(g),
+        f = a - n * Math.sin(g),
+        l = t + .6 * n * Math.cos(g),
+        c = a - .6 * n * Math.sin(g);
+    e.beginPath(), e.moveTo(t, a), e.lineTo(o, f), e.lineTo(t - (o - t), f), e.closePath(), e.stroke(), e.moveTo(l, c), e.lineTo(l - 2 * (l - t), c), e.stroke();
+    let r = o - t;
+    e.beginPath(), e.arc(t, f, r, Math.PI, 2 * Math.PI), e.stroke()
+}
+
+function E(e, t, a) {
+    const n = 30 * P * L,
+        g = Math.PI / 3;
+    let o = t + n / 2 * Math.cos(g),
+        f = a + n / 2 * Math.sin(g);
+    e.beginPath(), e.moveTo(t, a), e.lineTo(o, f), e.lineTo(t - (o - t), f), e.closePath(), e.stroke(), e.moveTo(t, f), e.lineTo(t, f + n), e.stroke(), e.beginPath(), e.moveTo(t + n, f + n), e.lineTo(t - n, f + n), e.lineTo(t - n, f - n), e.lineTo(t + n, f - n), e.closePath(), e.stroke()
+}
+
+function v(e) {
+    bbs = e.toBarsBeatsSixteenths();
+    var t = bbs.split(":");
+    return 16 * parseInt(t[0]) + 4 * parseInt(t[1]) + parseInt(t[2])
+}
+
+function y(e) {
+    transportTime16ths = v(e), startParts16ths = v(de), partTime16ths = transportTime16ths - startParts16ths, Tone.Transport.schedule((function(t) {
+        Tone.Draw.schedule((function() {
+            te(partTime16ths)
+        }), "+0.001"), y(function(e) {
+            bbs = e.toBarsBeatsSixteenths();
+            var t = bbs.split(":"),
+                a = parseInt(t[0]),
+                n = parseInt(t[1]),
+                g = parseInt(t[2]);
+            return (g += 1) > 3 && (g -= 4, (n += 1) > 3 && (n -= 4, a += 1)), Tone.Time(a + ":" + n + ":" + g)
+        }(e))
+    }), e)
+}
+
+function x(e) {
+    var t = e.time.split(":");
+    return {
+        start: 16 * parseInt(t[0]) + 4 * parseInt(t[1]) + parseInt(t[2]),
+        pitch: e.note
+    }
+}
+var w = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22];
+
+function q() {
+    let t = e.random_int(2, 22);
+    w = function(t, a, n) {
+        let g = [];
+        for (let o = 0; o < n; ++o) {
+            let n = e.random_int(t, a);
+            for (; g.includes(n);) n = e.random_int(t, a);
+            g.push(n)
+        }
+        return g
+    }(1, 22, t)
+}
+var j = -1;
+
+function $() {
+    -1 == j && (j = w[0]);
+    let t = j;
+    return e.random_dec() > .7 && (t = e.random_choice(w)), j = t, t
+}
+let z = !1;
+
+function ee(e) {
+    let t = M();
+    e.save(), e.textAlign = "center", e.textBaseline = "middle", e.scale(P, P), e.fillText(t, .5 * T * 1 / P, 1 * (W - .1 * W * .3) / P), e.restore()
+}
+
+function te(n = -1) {
+    let l = document.querySelector("canvas");
+    if (l.getContext) {
+        let c = l.getContext("2d");
+        P = T / 960, c.lineWidth = P;
+        let r = .1;
+        c.fillStyle = "black", c.fillRect(0, 0, l.width, l.height), c.strokeStyle = "white", c.fillStyle = "white", c.font = "12px sans-serif";
+        const {
+            start: s,
+            pitch: i
+        } = x(f[f.length - 1]);
+        n > s + 5 ? o < a.length ? function(e) {
+            const t = a[o],
+                n = g[o];
+            e.save(), e.textAlign = "left", e.textBaseline = "middle", e.translate(10 * P, .1 * W + 30 * o * P), e.scale(P, P), e.fillText(t + " " + n, 0, 0), e.restore(), o++
+        }(c) : (ee(c), ae(c), Tone.Transport.stop(), z = !0) : (function(e, n) {
+            answerIntersectingCirclePairs = [he(T), he(T), he(T)], answerCircleIntersectionPointParameters = [{
+                x: T / 4,
+                y: W / 4,
+                dashLen: T / 100,
+                gapLen: 0
+            }, {
+                x: T / 2,
+                y: W / 2,
+                dashLen: T / 100,
+                gapLen: T / 100
+            }, {
+                x: T / 4 * 3,
+                y: W / 4 * 3,
+                dashLen: T / 200,
+                gapLen: T / 200
+            }];
+            let o = G[0][0],
+                f = a.indexOf(o),
+                l = g[f];
+            for (let e = 0; e < l.length; ++e) {
+                let a = W - (W * (1 - 2 * n) * (t.indexOf(l[e]) / (t.length - 1)) + W * n);
+                answerCircleIntersectionPointParameters[e].y = a
+            }
+            for (let t = 0; t < 3; ++t) {
+                cp = answerIntersectingCirclePairs[t], params = answerCircleIntersectionPointParameters[t];
+                const a = Math.floor(2 * Math.PI * 10 / (params.dashLen + params.gapLen)),
+                    n = [];
+                for (let e = 0; e < a; e++) n.push(params.dashLen), n.push(params.gapLen);
+                e.save(), e.setLineDash(n), e.beginPath(), e.arc(cp.c1_x + params.x, cp.c1_y + params.y, cp.r1, 0, 2 * Math.PI), e.stroke(), e.beginPath(), e.arc(cp.c2_x + params.x, cp.c2_y + params.y, cp.r2, 0, 2 * Math.PI), e.stroke(), e.restore()
+            }
+        }(c, r), function(a, n) {
+            let g = .1;
+            for (let o = 0; o < f.length; o++) {
+                const {
+                    start: l,
+                    pitch: c
+                } = x(f[o]);
+                animationOffset = 0, n >= l && (animationOffset = 1);
+                let r = c.slice(0, -1),
+                    s = t.indexOf(r);
+                if (0 === animationOffset) {
+                    let n = W - W * g * 2,
+                        l = (T - T * g * 2) * o / f.length + T * g,
+                        c = n - n * s / (t.length - 1) + W * g,
+                        r = $();
+                    switch (J && (L = e.random_choice([.5, 1, 1.2, 1.6, 2])), a.save(), a.translate(l, c), e.random_bool(.1) && a.rotate(Math.PI / 8 * e.random_int(0, 8)), l = 0, c = 0, r) {
+                        case 1:
+                            S(a, 20 * P, 8, l, c);
+                            break;
+                        case 2:
+                            N(a, 25 * P, 5, l, c);
+                            break;
+                        case 3:
+                            A(a, 30 * P, 5, l, c);
+                            break;
+                        case 4:
+                            X(a, l, c);
+                            break;
+                        case 5:
+                            O(a, l, c);
+                            break;
+                        case 6:
+                            H(a, l, c);
+                            break;
+                        case 7:
+                            K(a, l, c);
+                            break;
+                        case 8:
+                            C(a, l, c);
+                            break;
+                        case 9:
+                            B(a, l, c);
+                            break;
+                        case 10:
+                            _(a, l, c);
+                            break;
+                        case 11:
+                            R(a, l, c);
+                            break;
+                        case 12:
+                            Q(a, l, c);
+                            break;
+                        case 13:
+                            U(a, l, c);
+                            break;
+                        case 14:
+                            u(a, l, c);
+                            break;
+                        case 15:
+                            D(a, l, c);
+                            break;
+                        case 16:
+                            k(a, l, c);
+                            break;
+                        case 17:
+                            m(a, l, c);
+                            break;
+                        case 18:
+                            V(a, l, c);
+                            break;
+                        case 19:
+                            p(a, l, c);
+                            break;
+                        case 20:
+                            F(a, l, c);
+                            break;
+                        case 21:
+                            E(a, l, c);
+                            break;
+                        default:
+                            Z(a, 4 * P, 6 * P, l, c)
+                    }
+                    a.restore()
+                }
+            }
+        }(c, n))
+    } else alert("You need Safari or Firefox 1.5+ to see this demo.")
+}
+
+function ae(t) {
+    switch (h) {
+        case 1:
+            ! function(t) {
+                let a = .45 * W,
+                    n = .2 * a,
+                    g = a - n,
+                    o = 0;
+                for (let e = 0; e < G.length; e++) {
+                    const t = G[e];
+                    t.length > o && (o = t.length)
+                }
+                for (let e = 0; e < o + 1; e++) t.fillStyle = "white", t.beginPath(), t.arc(T / 2, W / 2, n + g * ((e + 1) / (o + 1)), 0, 2 * Math.PI), t.stroke();
+                const f = "ABCDEFGHIJKLMNOPQRSTUVWXYZ"; - 1 === ce && (ce = 2 * e.random_dec() * Math.PI);
+                for (let e = 0; e < f.length; e++) {
+                    const l = Math.PI / 13 * e + ce;
+                    let c = T / 2 + a * Math.cos(l),
+                        r = W / 2 + a * Math.sin(l),
+                        s = T / 2 + (n + g * (1 / (o + 1))) * Math.cos(l),
+                        i = W / 2 + (n + g * (1 / (o + 1))) * Math.sin(l);
+                    t.beginPath(), t.moveTo(s, i), t.lineTo(c, r), t.stroke();
+                    let h = T / 2 + .9 * (n + g * (1 / (o + 1))) * Math.cos(l + Math.PI / 13 * .5),
+                        G = W / 2 + .9 * (n + g * (1 / (o + 1))) * Math.sin(l + Math.PI / 13 * .5);
+                    t.beginPath(), t.arc(h, G, 3 * P + e / f.length * 2 * P, 0, 2 * Math.PI), t.stroke()
+                }
+                let l = ["+", "~", "!", "#", "%", "^", "&", "*"],
+                    c = new Array(o);
+                for (let e = 0; e < o; e++) c[e] = new Array(f.length).fill("");
+                for (let e = 0; e < G.length; e++) {
+                    const t = G[e];
+                    for (let a = 0; a < t.length; a++) {
+                        const n = t[a];
+                        let g = f.indexOf(n);
+                        c[a][g] = c[a][g] + l[e]
+                    }
+                }
+                for (let e = 0; e < o; e++)
+                    for (let a = 0; a < f.length; a++) {
+                        let f = c[e][a];
+                        if (0 != f.length) {
+                            const l = Math.PI / 13 * (a + .5) + ce;
+                            let c = n + g * ((e + 1.5) / (o + 1)),
+                                r = T / 2 + c * Math.cos(l),
+                                s = W / 2 + c * Math.sin(l);
+                            t.save(), t.translate(r, s), t.rotate(l + Math.PI / 2), t.font = "12px Arial", t.textAlign = "center", t.textBaseline = "middle", t.scale(P, P), t.fillText(f, 0, 0), t.restore()
+                        }
+                    }
+            }(t);
+            break;
+        case 2:
+            ! function(e) {
+                let t = .2;
+                e.strokeStyle = "white";
+                let a = T * (t / 2),
+                    n = W * (t / 2),
+                    g = T - T * (t / 2) * 2,
+                    o = W - W * (t / 2) * 2;
+                e.beginPath(), e.rect(a, n, g, o), e.stroke(), e.fillStyle = "white";
+                let f = 0;
+                for (let e = 0; e < G.length; e++) {
+                    const t = G[e];
+                    t.length > f && (f = t.length)
+                }
+                for (let t = 0; t < f + 1; t++) {
+                    e.fillStyle = "white";
+                    let l = a + g * (t / f);
+                    e.beginPath(), e.moveTo(l, n), e.lineTo(l, n + o), e.stroke()
+                }
+                const l = "ABCDEFGHIJKLMNOPQRSTUVWXYZ";
+                for (let t = 0; t < l.length; t++) {
+                    let f = n + o * ((t + 1) / l.length);
+                    e.beginPath(), e.moveTo(a, f), e.lineTo(a + g, f), e.stroke()
+                }
+                let c = ["+", "~", "!", "#", "%", "^", "&", "*"],
+                    r = new Array(f);
+                for (let e = 0; e < f; e++) r[e] = new Array(l.length).fill("");
+                for (let e = 0; e < G.length; e++) {
+                    const t = G[e];
+                    for (let a = 0; a < t.length; a++) {
+                        const n = t[a];
+                        let g = l.indexOf(n);
+                        r[a][g] = r[a][g] + c[e]
+                    }
+                }
+                for (let t = 0; t < f; t++)
+                    for (let c = 0; c < l.length; c++) {
+                        let s = r[t][c];
+                        if (0 != s.length) {
+                            let r = a + g * ((t + .5) / f),
+                                i = n + o * ((c + .5) / l.length);
+                            e.save(), e.translate(r, i), e.font = "20px Arial", e.textAlign = "center", e.textBaseline = "middle", e.scale(P, P), e.fillText(s, 0, 0), e.restore()
+                        }
+                    }
+            }(t);
+            break;
+        case 3:
+            ! function(t) {
+                if (0 === ne.length)
+                    for (let t = 0; t < G.length; t++) {
+                        const a = G[t];
+                        for (let t = 0; t < a.length; t++) ne.push(e.random_bool(.5))
+                    }
+                let a = .2;
+                t.strokeStyle = "white";
+                let n = T * (a / 2),
+                    g = W * (a / 2),
+                    o = T - T * (a / 2) * 2,
+                    f = W - W * (a / 2) * 2;
+                const l = "ABCDEFGHIJKLMNOPQRSTUVWXYZ";
+                let c = 14;
+                for (let e = 0; e < c + 1; e++) {
+                    let a = n + o * (e / c);
+                    for (let n = 0; n < 2 * l.length + 1; n++) {
+                        let o = g + f * (n / (2 * l.length));
+                        t.beginPath(), 0 == e & n < l.length ? t.arc(a, o, f / (2 * l.length + 1) * .25 * (.5 + .5 * n / l.length), 0, 2 * Math.PI) : e == c && n > l.length + 1 ? t.arc(a, o, f / (2 * l.length + 1) * .25 * (1 - .5 * (n - (l.length + 1)) / l.length), 0, 2 * Math.PI) : t.arc(a, o, f / (2 * l.length + 1) * .25, 0, 2 * Math.PI), 26 == n & e % 2 == 0 ? t.fill() : t.stroke()
+                    }
+                }
+                let r = 0;
+                for (let e = 0; e < G.length; e++) {
+                    const a = G[e];
+                    let s = n + o * (2 * e / c),
+                        i = g + .5 * f,
+                        h = 1,
+                        d = 0;
+                    for (let G = 0; G < a.length; G++) {
+                        e + h + a.length + 1 > c && (h = c - a.length - e - 1);
+                        const M = a[G];
+                        let I = n + o * ((e + h + G + d) / c);
+                        I == s && (d = 1, I = n + o * ((e + h + G + d) / c));
+                        let T = g + f * (l.indexOf(M) / (2 * l.length));
+                        ne[r] && (T = W - T), r++, t.save(), t.beginPath(), t.moveTo(s, i), t.lineTo(I, T), 0 != e && t.setLineDash([P * e / 2, P * e / 2]), t.stroke(), t.closePath(), t.beginPath(), t.arc(I, T, f / (2 * l.length + 1) * .25, 0, 2 * Math.PI), t.fill(), t.restore()
+                    }
+                }
+            }(t);
+            break;
+        case 4:
+            ! function(e) {
+                let t = .1;
+                e.strokeStyle = "white";
+                let a = T / 2,
+                    n = W / 2,
+                    g = W * (1 - 2 * t) / 2;
+                const o = "ABCDEFGHIJKLMNOPQRSTUVWXYZ";
+                for (let t = 0; t < G.length; t++) {
+                    const f = Math.PI / (G.length / 2) * t;
+                    let l = a + g * Math.cos(f),
+                        c = n + g * Math.sin(f);
+                    e.beginPath(), e.moveTo(a, n), e.lineTo(l, c), e.stroke();
+                    const r = .25,
+                        s = G[t];
+                    for (let t = 0; t < s.length; t++) {
+                        let l = (g - g * r) * ((t + 1) / s.length) + g * r,
+                            c = a + l * Math.cos(f),
+                            i = n + l * Math.sin(f),
+                            h = 0;
+                        t % 2 == 0 && (h = Math.PI);
+                        let G = g * r * Math.sin(45) / 2;
+                        e.save(), e.translate(c, i), e.rotate(f + Math.PI / 4 + h), e.beginPath(), e.moveTo(0, 0), e.lineTo(G, G), e.stroke();
+                        let d = o.indexOf(s[t]).toString(2);
+                        d = d.padStart(5, "0");
+                        for (let t = 0; t < d.length; t++) {
+                            let a = G * (t + 1) / d.length,
+                                n = G / 4;
+                            "1" == d[t] && (n *= 2);
+                            let g = 0;
+                            t % 2 == 0 && (g = Math.PI), e.save(), e.translate(a, a), e.rotate(Math.PI / 4 + Math.PI / 2 + g), e.beginPath(), e.moveTo(0, 0), e.lineTo(n, 0), e.stroke(), "1" == d[t] && (e.moveTo(n, 0), e.lineTo(n, -n / 3), e.stroke()), e.restore()
+                        }
+                        e.restore()
+                    }
+                }
+            }(t);
+            break;
+        case 5:
+            ! function(e) {
+                let t = .45 * W,
+                    a = .2 * t,
+                    n = t - a,
+                    g = [];
+                for (let e = 0; e < G.length; e++) {
+                    const t = G[e];
+                    for (let e = 0; e < t.length; e++) g.push(t[e]);
+                    g.push("0")
+                }
+                const o = "ABCDEFGHIJKLMNOPQRSTUVWXYZ";
+                for (let t = 0; t < o.length + 1; t++) e.strokeStyle = "white", e.beginPath(), e.arc(T / 2, W / 2, a + n * (t / o.length), 0, 2 * Math.PI), e.stroke();
+                let f = g.length;
+                for (let n = 0; n < f; n++) {
+                    const g = Math.PI / (f / 2) * n - .5 * Math.PI;
+                    let o = T / 2 + t * Math.cos(g),
+                        l = W / 2 + t * Math.sin(g),
+                        c = T / 2 + a * Math.cos(g),
+                        r = W / 2 + a * Math.sin(g);
+                    e.beginPath(), e.moveTo(c, r), e.lineTo(o, l), e.stroke()
+                }
+                for (let l = 0; l < g.length; l++) {
+                    const c = g[l];
+                    if ("0" != c) {
+                        let g = o.indexOf(c);
+                        const r = Math.PI / (f / 2) * (l + .5) - .5 * Math.PI;
+                        let s = a + n * ((g + .5) / o.length),
+                            i = T / 2 + s * Math.cos(r),
+                            h = W / 2 + s * Math.sin(r);
+                        e.beginPath(), e.moveTo(i, h), e.arc(i, h, t / (4 * f), 0, 2 * Math.PI), e.fill()
+                    }
+                }
+            }(t);
+            break;
+        case 6:
+            ! function(t) {
+                let a = .45 * W,
+                    n = .2 * a,
+                    g = a - n;
+                if (0 === oe.length)
+                    for (let t = 0; t < G.length; t++) {
+                        let t = 2 * Math.PI * e.random_dec();
+                        oe.push(t)
+                    }
+                let o = 208,
+                    f = 2 * Math.PI / o;
+                for (let e = 0; e < G.length; e++) {
+                    let a = ge(G[e]),
+                        o = oe[e],
+                        l = g * ((e + 1) / G.length) + n;
+                    for (let n = 0; n < a.length; n++) {
+                        const g = a[n];
+                        for (let a = 0; a < g.length; a++) {
+                            let n = g[a],
+                                c = 3;
+                            Math.cos(o + f / 2), Math.sin(o + f / 2);
+                            switch (t.lineWidth = P, n) {
+                                case "-":
+                                    t.beginPath(), t.arc(T / 2, W / 2, l, o, o + 3 * f), t.stroke(), c = 4;
+                                    break;
+                                case ".":
+                                    c = 2;
+                                    let a = T / 2 + (l - (3 + e) * P) * Math.cos(o + f / 2),
+                                        n = W / 2 + (l - (3 + e) * P) * Math.sin(o + f / 2),
+                                        g = T / 2 + (l + (3 + e) * P) * Math.cos(o + f / 2),
+                                        r = W / 2 + (l + (3 + e) * P) * Math.sin(o + f / 2);
+                                    t.beginPath(), t.moveTo(a, n), t.lineTo(g, r), t.stroke()
+                            }
+                            o += c * f
+                        }
+                    }
+                }
+            }(t);
+            break;
+        case 7:
+        default:
+            le(t);
+            break;
+        case 8:
+            ! function(e) {
+                let t = .2;
+                e.strokeStyle = "white";
+                let a = T * (t / 2),
+                    n = W * (t / 2),
+                    g = T - T * (t / 2) * 2,
+                    o = W - W * (t / 2) * 2;
+                e.fillStyle = "white";
+                let f = 13,
+                    l = o / G.length,
+                    c = g / f;
+                const r = 4,
+                    s = 3,
+                    i = l / r,
+                    h = c / s,
+                    d = [];
+                for (let e = 1; e < r; e++)
+                    for (let t = 1; t < s; t++) {
+                        const a = t * h,
+                            n = e * i;
+                        d.push({
+                            x: a,
+                            y: n
+                        })
+                    }
+                for (let t = 0; t < G.length; t++) {
+                    const l = G[t];
+                    let r = (g - g * (l.length / f)) / 2;
+                    for (let s = 0; s < l.length; s++) {
+                        const i = fe(l[s]);
+                        let h = a + r + g * (s / f),
+                            M = n + o * (t / G.length);
+                        for (let t = 0; t < i.length; t++) {
+                            const a = i[t];
+                            d[t];
+                            1 == a && (e.beginPath(), e.arc(h + d[t].x, M + d[t].y, c / 8, 0, 2 * Math.PI), e.fill())
+                        }
+                    }
+                }
+            }(t);
+            break;
+        case 9:
+            ! function(t) {
+                let a = .45 * W,
+                    n = .2;
+                t.strokeStyle = "white";
+                let g = T * (n / 2),
+                    o = W * (n / 2),
+                    f = T - T * (n / 2) * 2,
+                    l = W - W * (n / 2) * 2;
+                t.fillStyle = "white";
+                const c = "ABCDEFGHIJKLMNOPQRSTUVWXYZ"; - 1 === ce && (ce = 2 * e.random_dec() * Math.PI);
+                for (let e = 0; e < c.length; e++) {
+                    const n = Math.PI / 13 * e + ce;
+                    let g = T / 2 + .3 * a * Math.cos(n),
+                        o = W / 2 + .3 * a * Math.sin(n);
+                    t.beginPath(), t.arc(g, o, 3 * P + e / c.length * 2 * P, 0, 2 * Math.PI), t.stroke()
+                }
+                const r = 3,
+                    s = 3;
+                let i = 0;
+                t.save();
+                for (let e = 0; e < r; e++)
+                    for (let n = 0; n < s; n++)
+                        if (1 !== e || 1 !== n) {
+                            let r = g + e / 2 * f,
+                                s = o + n / 2 * l;
+                            t.beginPath(), t.arc(r, s, 3 * P + .25 * i, 0, 2 * Math.PI), t.fill();
+                            const h = G[i];
+                            for (let e = 0; e < h.length; e++) {
+                                const n = h[e];
+                                let g = c.indexOf(n);
+                                const o = Math.PI / 13 * g + ce;
+                                let f = T / 2 + .3 * a * Math.cos(o),
+                                    l = W / 2 + .3 * a * Math.sin(o),
+                                    i = re(r, s, f, l),
+                                    G = se(r, s, f, l);
+                                const d = .01 * W,
+                                    M = (e + 2) * Math.PI / G,
+                                    I = Math.PI;
+                                t.save(), t.beginPath(), t.translate(r, s), t.rotate(i);
+                                for (let e = 0; e <= G; e++) {
+                                    const a = 0 + d * Math.sin(M * (e - 0) + I);
+                                    t.lineTo(e, a), t.lineWidth = P
+                                }
+                                t.stroke(), t.restore(), t.beginPath(), t.arc(f, l, 3 * P + g / c.length * 2 * P, 0, 2 * Math.PI), t.fill()
+                            }
+                            i++
+                        } t.restore()
+            }(t)
+    }
+}
+let ne = [];
+
+function ge(e) {
+    const t = {
+        A: ".-",
+        B: "-...",
+        C: "-.-.",
+        D: "-..",
+        E: ".",
+        F: "..-.",
+        G: "--.",
+        H: "....",
+        I: "..",
+        J: ".---",
+        K: "-.-",
+        L: ".-..",
+        M: "--",
+        N: "-.",
+        O: "---",
+        P: ".--.",
+        Q: "--.-",
+        R: ".-.",
+        S: "...",
+        T: "-",
+        U: "..-",
+        V: "...-",
+        W: ".--",
+        X: "-..-",
+        Y: "-.--",
+        Z: "--..",
+        " ": " "
+    };
+    return e.toUpperCase().split("").map((e => t[e] || "")).join(" ")
+}
+let oe = [];
+
+function fe(e) {
+    console.log('using fe', e);
+    const t = {
+        a: "100000",
+        b: "101000",
+        c: "110000",
+        d: "110100",
+        e: "100100",
+        f: "111000",
+        g: "111100",
+        h: "101100",
+        i: "011000",
+        j: "011100",
+        k: "100010",
+        l: "101010",
+        m: "110010",
+        n: "110110",
+        o: "100110",
+        p: "111010",
+        q: "111110",
+        r: "101110",
+        s: "011010",
+        t: "011110",
+        u: "100011",
+        v: "101011",
+        w: "110011",
+        x: "110111",
+        y: "100111",
+        z: "111011"
+    };
+    return e.toLowerCase().split("").map((e => t[e] || "")).join(" ")
+}
+
+function le(e) {
+    e.strokeStyle = "white";
+    let t = .1 * T,
+        a = .1 * W,
+        n = T - .1 * T * 2,
+        g = W - .1 * W * 2;
+    e.beginPath(), e.rect(t, a, n, g), e.stroke(), e.fillStyle = "white";
+    let o = n / 13;
+    const f = g / G.length / 4,
+        l = o / 3,
+        c = [];
+    for (let e = 1; e < 4; e++)
+        for (let t = 1; t < 3; t++) {
+            const a = t * l,
+                n = e * f;
+            c.push({
+                x: a,
+                y: n
+            })
+        }
+    for (let o = 0; o < 14; o++) {
+        e.fillStyle = "white";
+        let f = t + n * (o / 13);
+        e.beginPath(), e.moveTo(f, a), e.lineTo(f, a + g), e.stroke()
+    }
+    for (let o = 0; o < G.length; o++) {
+        let f = a + g * ((o + 1) / G.length);
+        e.beginPath(), e.moveTo(t, f), e.lineTo(t + n, f), e.stroke()
+    }
+    for (let f = 0; f < G.length; f++) {
+        const l = G[f];
+        for (let r = 0; r < l.length; r++) {
+            const s = fe(l[r]);
+            let i = t + n * (r / 13),
+                h = a + g * (f / G.length);
+            for (let t = 0; t < s.length; t++) {
+                const a = s[t];
+                c[t];
+                e.beginPath(), e.arc(i + c[t].x, h + c[t].y, o / 8, 0, 2 * Math.PI), 1 == a ? e.fill() : e.stroke()
+            }
+        }
+    }
+}
+let ce = -1;
+
+function re(e, t, a, n) {
+    var g = a - e,
+        o = n - t,
+        f = Math.atan2(o, g);
+    return f < 0 && (f += 2 * Math.PI), f
+}
+
+function se(e, t, a, n) {
+    var g = a - e,
+        o = n - t;
+    return Math.sqrt(g * g + o * o)
+}
+let ie = [];
+
+function he(t) {
+    return e.random_bool(.5) ? function(t) {
+        const a = t / 4,
+            n = 1.2 * t,
+            g = a + (n - a) / 2,
+            o = t / 4,
+            f = e.random_choice([-1, 1]),
+            l = e.random_num(a, n);
+        if (1 === f) {
+            if (l >= g) var c = e.random_num(a, g - o);
+            else c = e.random_num(g + o, n);
+            c < a && (c = a)
+        } else c = e.random_num(a, n);
+        const r = e.random_num(0, 2 * Math.PI),
+            s = Math.cos(r),
+            i = Math.sin(r);
+        return {
+            r1: l,
+            r2: c,
+            c1_x: l * s,
+            c1_y: l * i,
+            c2_x: f * c * s,
+            c2_y: f * c * i
+        }
+    }(t) : function(t) {
+        const a = t / 2,
+            n = 1.5 * t,
+            g = e.random_num(a, n),
+            o = e.random_num(a, n),
+            f = e.random_num(0, 2 * Math.PI),
+            l = Math.cos(f),
+            c = Math.sin(f),
+            r = f + e.random_num(Math.PI / 4, Math.PI / 2);
+        return {
+            r1: g,
+            r2: o,
+            c1_x: g * l,
+            c1_y: g * c,
+            c2_x: o * Math.cos(r),
+            c2_y: o * Math.sin(r)
+        }
+    }(t)
+}
+
+function Ge(e) {
+    if (z) {
+        let t = e.toUpperCase();
+        if ("S" === t) {
+            const e = document.createElement("canvas");
+            e.width = 9600, e.height = 9600;
+            const t = e.getContext("2d");
+            let a = T,
+                n = W,
+                g = P;
+            W = 9600, T = 9600, P = T / 960, t.lineWidth = P, t.fillStyle = "black", t.fillRect(0, 0, e.width, e.height), t.strokeStyle = "white", t.fillStyle = "white", ae(t), ee(t), T = a, W = n, P = g;
+            const o = e.toDataURL("image/png"),
+                f = document.createElement("a");
+            f.download = "canvas.png", f.href = o, document.body.appendChild(f), f.click(), document.body.removeChild(f)
+        } else if (["1", "2", "3"].includes(t)) {
+            let e = document.querySelector("canvas");
+            if (e.getContext) {
+                let a = parseInt(t) - 1;
+                h = I[a];
+                let n = e.getContext("2d");
+                P = T / 960, n.lineWidth = P;
+                n.fillStyle = "black", n.fillRect(0, 0, e.width, e.height), n.strokeStyle = "white", n.fillStyle = "white", n.font = "12px sans-serif", ee(n), ae(n)
+            }
+        }
+    } else {
+        let o = e.toUpperCase();
+        if (t.includes(o)) {
+            n || (Tone.start(), n = new Tone.MonoSynth({
+                oscillator: {
+                    type: "sine"
+                },
+                envelope: {
+                    attack: .1
+                }
+            }).toDestination()), n.volume.value = -12, n.triggerAttackRelease(o + "4", "4n"), ie.length > 2 && ie.shift(), ie.push(o);
+
+            // the tune to play is revealed by g[a.indexOf(G[0][0])]
+            let e = G[0][0],
+                t = a.indexOf(e),
+                l = g[t],
+                c = ie.length === l.length && ie.every((function(e, t) {
+                    return e === l[t]
+                }));
+            !0 === c && function() {
+                de.toBarsBeatsSixteenths();
+                let e = new Tone.Part(((e, t) => {
+                    n.triggerAttackRelease(t.note, t.duration, e)
+                }), f);
+                e.loop = !1, e.playbackRate = 1, e.probability = 1, e.start(de), y(de), Tone.Transport.start()
+            }()
+        }
+    }
+}
+const de = Tone.Time("0:1:0");
+
+function Me() {
+    let n = Math.floor(tokenData.tokenId / 1e3);
+
+    artworkIndex0 = tokenData.tokenId - 1e3 * n;
+    console.log('artworkIndex0', artworkIndex0, n);
+
+    function Me1(e) {
+        G = [];
+        let t = 8 * e,
+            a = t + 8;
+        for (let e = t; e < a; ++e) G.push(i(l, e % 2047));
+        console.log(G)
+    };
+
+    Me1(artworkIndex0);
+
+    fullText = d(6, 13) + G.join(''); // not used anywhere directly
+    console.log('fulltext', fullText);
+
+    function Me2() {
+        for (let n = 0; n < a.length; n++) {
+            let a = [];
+            for (let n = 0; n < 3; n++) {
+                let o = e.random_choice(t);
+                a.push(o), 3 == a.length && (g.includes(a) ? (a = [], n = 0) : g.push(a))
+            }
+        }
+    };
+    Me2();
+
+    function Me3() {
+        let e = 0;
+        for (let t = 0; t < G.length; t++) {
+            const n = G[t];
+            for (let t = 0; t < n.length; t++) {
+                const o = n[t],
+                    l = a.indexOf(o),
+                    c = g[l];
+                for (let t = 0; t < c.length; t++) {
+                    const a = c[t];
+                    let n = {
+                        time: `${parseInt(e/16)}:${parseInt(e%16/4)}:${e%16%4%4}`,
+                        note: a + "4",
+                        duration: "4n"
+                    };
+                    f.push(n), e++
+                }
+            }
+        }
+    };
+
+    Me3();
+
+    h = e.random_int(1, 9), I = [5, 1, 4].includes(h) ? [5, 1, 4] : [7, 2, 3].includes(h) ? [7, 2, 3] : [8, 6, 9], L = e.random_choice([.5, 1, 1.2, 1.4, 1.6, 1.8, 2]), J = e.random_bool(.03), q(),
+        function() {
+            let {
+                clientWidth: e,
+                clientHeight: t
+            } = document.querySelector("div");
+            e |= 0, t |= 0, T = e, W = e / 1 | 0, W > t && (W = t, T = 1 * W | 0);
+            let a = document.querySelector("canvas");
+            a.width = T, a.height = W
+        }(), te()
+}
+document.addEventListener("keydown", (function(e) {
+    Ge(e.key)
+}));
+
+
+</script>
+<style>
+    body {
+            display: flex;
+            flex-direction: column;
+            margin: 0;
+            padding: 10px;
+            height: 100vh;
+            width: 100vw;
+            box-sizing: border-box;
+        }
+</style>
+<body id="start" onload="Me()">
+<div style="flex-grow:1;display:flex;justify-content: center;align-items: center;">
+    <canvas></canvas>
+</div> </script></body></html>

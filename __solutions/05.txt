@@ -1,0 +1,25 @@
+05: done
+
+https://docs.google.com/spreadsheets/d/1vfzhv_D0V6EdHUO9eZW9oGd2fOe_4oe1i9fW2noming/edit#gid=0
+
+part 1: Bacon cipher => HELP
+
+part 2: Bacon cipher + Caesar => AUTOKEY
+
+part 3:
+
+RIKE
+FMHV
+UEPWM
+
+vigenere with key from ORIGINS video as key -> MUTANT FOUNDRY
+RECOVERED 2 FILES:
+ - /RST/MARY/MARY
+ - /MESSAGES/KU/KU-5
+
+part 4 (used the KLARA table): DORIAN OFFSHOOT
+RECOVERED 3 FILES:
+ - /CLASSIFIED/OPS/WV-M
+ - /CLASSIFIED/OPS/VIET
+ - /MESSAGES/KU/KU-4
+

@@ -1,0 +1,19 @@
+classified/ORIGINS.MP4  - done
+
+v te casti s brainwashnutym vypovidajicim jsou podezrele blikajici bile (-) a cerne (.) kruhy
+
+[
+-.---..-,
+-.--....,
+-.-.--.-,
+-.---.-.,
+-.-.--..,
+-.-.-.--,
+-.----..,
+-.--.---,
+-.-----.,
+-.-.--.-,
+-.--..-.,
+]
+- = 0, . = 1
+ascii => FORESTCHARM -> used in Track 5
